@@ -18,7 +18,7 @@ const { minify: minifyHtml } = require('html-minifier-terser');
 const { minify: minifyJs } = require('terser');
 const { POSTS, POST_ORDER, HUBS } = require('../posts.js');
 const SITE_HOME_URL = 'https://samcbarth.com';
-const MEETING_URL = 'https://meetings.hubspot.com/sam-barth/free-hubspot-workshop';
+const MEETING_URL = 'https://meetings.hubspot.com/sam-barth/free-hubspot-workshop?utm_source=blog&utm_medium=post-card&utm_campaign=free-workshop';
 
 // Listed = indexable and shown in lists. Noindexed posts keep their page; merged posts become redirects.
 const isListed = (id) => Boolean(POSTS[id] && !POSTS[id].noindex && !POSTS[id].mergedInto);
