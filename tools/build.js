@@ -233,6 +233,153 @@ function copyRecursive(src, dest) {
     });
   }
   const INLINE_MEDIA = {
+    post176: {
+      image: 'https://images.unsplash.com/photo-1771218829718-38d86206c5f5?w=900&h=650&fit=crop&q=80',
+      caption: "Content made by AI now needs a machine-readable mark when it is published in the EU. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1526979887034-612a597add81?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Deferred deadlines and live deadlines can sit side by side in the same law. Photo via Unsplash."
+    },
+    post175: {
+      image: 'https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?w=900&h=650&fit=crop&q=80',
+      caption: "A dollar limit per user or role turns an open-ended AI bill into a budget someone owns. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1622801179563-94f5aa9a1c6d?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Routing simple requests to cheaper models is the fastest cost lever most teams have. Photo via Unsplash."
+    },
+    post174: {
+      image: 'https://images.unsplash.com/photo-1768839722988-91767bb82b10?w=900&h=650&fit=crop&q=80',
+      caption: "Agent logs are useful for debugging and risky to keep, because they hold whatever the agent saw. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1634804306598-f2efe3ead034?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Permissions set to the job, not to the platform's maximum, are the simplest protection available. Photo via Unsplash."
+    },
+    post173: {
+      image: 'https://images.unsplash.com/photo-1776797391265-01a0490d4c99?w=900&h=650&fit=crop&q=80',
+      caption: "When an assistant summarizes a message, the subscriber may never open the original. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1781606989061-420b8dda8a17?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Sending more email is easy now. Getting it read is not. Photo via Unsplash."
+    },
+    post172: {
+      image: 'https://images.unsplash.com/photo-1766431098742-dbbcd6f15ef6?w=900&h=650&fit=crop&q=80',
+      caption: "A visit counter cannot tell a shopper from a crawler without help. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1569261655993-3ae347322edd?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Reports built on raw sessions now mix people, AI agents and crawlers into one number. Photo via Unsplash."
+    },
+    post171: {
+      image: 'https://images.unsplash.com/photo-1733503747506-773e56e4078f?w=900&h=650&fit=crop&q=80',
+      caption: "A shopper who asked an assistant first often arrives with the decision half made. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1734213025320-1aa0c14d01b4?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Product pages now have two readers: the person and the AI that sent them. Photo via Unsplash."
+    },
+    post170: {
+      image: 'https://images.unsplash.com/photo-1577705998148-6da4f3963bc8?w=900&h=650&fit=crop&q=80',
+      caption: "How a company explains a layoff now matters to investors and to the people who stay. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Large software vendors are reshaping teams at the same time they sell AI as a way to do more with less. Photo via Unsplash."
+    },
+    post169: {
+      image: 'https://images.unsplash.com/photo-1787834565211-ef49925ffac1?w=900&h=650&fit=crop&q=80',
+      caption: "Email, files and calendars are where most of a company's working knowledge lives, and agents want all of it. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1729912316345-652d928d1e1a?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "A 30-day limit on derived data changes how AI tools can build memory over time. Photo via Unsplash."
+    },
+    post168: {
+      image: 'https://images.unsplash.com/photo-1540496905036-5937c10647cc?w=900&h=650&fit=crop&q=80',
+      caption: "Credits bought in a contract only become value when teams build them into daily work. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1694152417581-2267d9a9a316?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Consumption pricing moves the question from what you bought to what you actually ran. Photo via Unsplash."
+    },
+    post167: {
+      image: 'https://images.unsplash.com/photo-1757840615064-ec12011ebe84?w=900&h=650&fit=crop&q=80',
+      caption: "Every AI summary and virtual agent reply has a running cost that grows with use. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1762884613665-43e760bb15b2?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Margins hold when efficiency gains keep pace with usage, and that balance is never permanent. Photo via Unsplash."
+    },
+    post166: {
+      image: 'https://images.unsplash.com/photo-1692327930835-ab52084b09f6?w=900&h=650&fit=crop&q=80',
+      caption: "Clicks from AI answers are still a small slice of most analytics reports, but the slice is uneven by industry. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1762427354251-f008b64dbc32?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Referral counts miss the people who read an AI answer and never click at all. Photo via Unsplash."
+    },
+    post165: {
+      image: 'https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=900&h=650&fit=crop&q=80',
+      caption: "A strong debut and a sharp market drop a day apart show how unsettled sentiment around AI still is. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "For buyers of AI tools, a public vendor means quarterly scrutiny of pricing and growth. Photo via Unsplash."
+    },
+    post164: {
+      image: 'https://images.unsplash.com/photo-1725379448168-e33c5e09d47e?w=900&h=650&fit=crop&q=80',
+      caption: "Email platforms hold years of list history, consent records and automations that do not move easily. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1773158742082-6f26389f7492?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "A new owner changes priorities first and pricing second. Planning for both is cheaper than reacting. Photo via Unsplash."
+    },
+    post163: {
+      image: 'https://images.unsplash.com/photo-1599658880436-c61792e70672?w=900&h=650&fit=crop&q=80',
+      caption: "Cost and outcome on the same report is the view finance teams have been asking for since the first pilots. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1725258080098-727051947997?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Announced and shipped are different dates, and several Ignite items are still on the roadmap. Photo via Unsplash."
+    },
+    post162: {
+      image: 'https://images.unsplash.com/photo-1643804926339-e94f0a655185?w=900&h=650&fit=crop&q=80',
+      caption: "Asking an assistant to look up a deal is everyday use. A nightly agent run over every record is something else. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1759571796674-295d4e332813?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Usage that moves outside the HubSpot screens still needs someone watching the meter. Photo via Unsplash."
+    },
+    post161: {
+      image: 'https://images.unsplash.com/photo-1582139329536-e7284fece509?w=900&h=650&fit=crop&q=80',
+      caption: "Revenue counts the chips shipped. The balance sheet shows how many of those sales Nvidia helped make possible. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1761429484079-a260d4a0f358?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Every AI price a business pays sits on top of hardware bought this way. Photo via Unsplash."
+    },
+    post160: {
+      image: 'https://images.unsplash.com/photo-1584949091598-c31daaaa4aa9?w=900&h=650&fit=crop&q=80',
+      caption: "The lawsuit focuses on how models were tested and monitored, not on what they were built to do. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1508345228704-935cc84bf5e2?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Containment is a choice made before the test starts, not a fix applied after something escapes. Photo via Unsplash."
+    },
+    post159: {
+      image: 'https://images.unsplash.com/photo-1691397119215-5e7bb8a10118?w=900&h=650&fit=crop&q=80',
+      caption: "People ask ChatGPT the same local questions they used to type into a search bar. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1783749046993-205c0f5446a0?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "Hours, address and what you sell are the boring details an AI answer gets wrong first. Photo via Unsplash."
+    },
+    post158: {
+      image: 'https://images.unsplash.com/photo-1777734794648-2bd10e93f0b2?w=900&h=650&fit=crop&q=80',
+      caption: "Power and construction are the slow parts of an AI buildout, and the parts every hyperscaler is competing for. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1783419752280-46a2073ef7dc?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "A cloud operator measures racks by how busy they are, not by how many were installed. Photo via Unsplash."
+    },
+    post157: {
+      image: 'https://images.unsplash.com/photo-1710360683896-e0506fb3579a?w=900&h=650&fit=crop&q=80',
+      caption: "Halligan framed the return in three chapters: inbound, the CRM platform, and now the layer that connects everything else. Photo via Unsplash.",
+      side: 'left', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1781246435700-afec19012b45?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "If AI tools do more of the work from outside HubSpot, the records inside it carry more weight, not less. Photo via Unsplash."
+    },
+    post156: {
+      image: 'https://images.unsplash.com/photo-1768839724256-28cd4a373209?w=900&h=650&fit=crop&q=80',
+      caption: "Time saved only becomes value when someone decides where it goes and records the result. Photo via Unsplash.",
+      side: 'right', after: 3,
+      supportImage: 'https://images.unsplash.com/photo-1758518727667-995863b2de71?w=1200&h=675&fit=crop&q=80',
+      supportCaption: "The question in the room is no longer whether the agent works. It is who owns the number it moved. Photo via Unsplash."
+    },
     post155: {
       image: 'https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=900&h=650&fit=crop&q=80',
       caption: "Personal AI assistants are starting to handle shopping and service tasks on a customer's behalf. Photo via Unsplash.",
@@ -1863,6 +2010,27 @@ function copyRecursive(src, dest) {
     };
   }
   const INLINE_QUOTES = {
+    post176: { after: 6, quotes: [makeQuote("Compliance view", { text: "That is the nearest real deadline for most organisations, and it is the one the deferral headlines have obscured.", source: "Regulation-AI.eu", sourceUrl: "https://www.regulation-ai.eu/en/omnibus" }), makeQuote("Commission view", { text: "machine-readable marks shall be embedded in synthetic content", source: "European Commission", sourceUrl: "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act" })] },
+    post175: { after: 5, quotes: [makeQuote("Tech press view", { text: "Agents can run up large bills quickly, and Amazon Bedrock Gateway is AWS’s answer.", source: "tbreak", sourceUrl: "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman" }), makeQuote("Builder view", { text: "The numbers come from AWS and its customers, so test with your own data before deciding", source: "AWS Builders, via dev.to", sourceUrl: "https://dev.to/aws-builders/aws-reinvent-2026-day-2-the-ceo-keynote-and-new-services-read-for-business-1bnb" })] },
+    post174: { after: 6, quotes: [makeQuote("Regulator view", { text: "recognizing that logs may contain prompts and sensitive personal data about users or third parties", source: "Global Privacy Assembly", sourceUrl: "https://globalprivacyassembly.com/wp-content/uploads/2026/11/Resolution-on-Privacy-protective-Agentic-AI.pdf" }), makeQuote("Platform view", { text: "Agent permissions should reflect the actions the agent is authorized to perform, not the maximum access its platform supports.", source: "Microsoft Learn", sourceUrl: "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance" })] },
+    post173: { after: 5, quotes: [makeQuote("Deliverability view", { text: "As AI increasingly finds and acts on information without subscribers needing to open or click, the traditional engagement signals mailbox providers rely on to assess sender reputation are becoming less reliable", source: "Guy Hanson, Validity, via MarTech", sourceUrl: "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027" }), makeQuote("Practitioner view", { text: "With AI and automation, brands can produce and send more emails than ever. But higher volumes don’t automatically translate into better reach", source: "Pierre Pignault, MailSoar, via MarTech", sourceUrl: "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027" })] },
+    post172: { after: 6, quotes: [makeQuote("Retail press view", { text: "Bot traffic share reached 27% on Black Friday, led by Meta and Google.", source: "Chain Store Age", sourceUrl: "https://chainstoreage.com/black-friday-breaks-records-and-forecasts-online-spend" }), makeQuote("Marketing view", { text: "Existing analytics can misclassify AI-assisted purchases as search or direct traffic, concealing the contribution of conversational interfaces and agents.", source: "MarketingProfs", sourceUrl: "https://www.marketingprofs.com/opinions/2026/56258/ai-update-november-13-2026-ai-news-and-views-from-the-past-week" })] },
+    post171: { after: 5, quotes: [makeQuote("Retail press view", { text: "AI site traffic converted 68% better than non-AI traffic on Black Friday", source: "Chain Store Age", sourceUrl: "https://chainstoreage.com/black-friday-breaks-records-and-forecasts-online-spend" }), makeQuote("Skeptic view", { text: "The conversion data comes with limits.", source: "CMSWire", sourceUrl: "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide" })] },
+    post170: { after: 6, quotes: [makeQuote("SAP view", { text: "continuously reviews its organization to ensure it remains aligned with its strategy and customer needs.", source: "SAP, via TheStreet", sourceUrl: "https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring" }), makeQuote("Labor market view", { text: "Naming AI in a layoff announcement can win over investors while pushing current and prospective employees away.", source: "StockTitan", sourceUrl: "https://www.stocktitan.net/articles/layoffs-2026-tracker-companies-job-cuts-ai" })] },
+    post169: { after: 5, quotes: [makeQuote("Google view", { text: "AI agents or similar access tools must use MCP to access Workspace data, rather than calling Workspace REST APIs directly.", source: "Google Workspace Updates", sourceUrl: "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html" }), makeQuote("Developer view", { text: "Data your agent derives from Workspace, such as embeddings and memory indexes, can’t be kept longer than 30 days.", source: "Apidog", sourceUrl: "https://apidog.com/blog/google-workspace-api-terms-ai-agents" })] },
+    post168: { after: 6, quotes: [makeQuote("Market view", { text: "Bhusri acknowledged that the company is still in the early stages of its AI consumption model", source: "MarketBeat", sourceUrl: "https://www.marketbeat.com/articles/software-stocks-are-being-sold-as-ai-casualtiesworkday-tests-the-theory" }), makeQuote("Analyst view", { text: "Management noted early signs of this model improving customer engagement and monetization, but cautioned that broader adoption will take time.", source: "StockStory, via TradingView", sourceUrl: "https://www.tradingview.com/news/stockstory:cf6fbf102094b:0-workday-q3-cy2026-deep-dive-ai-adoption-accelerates-core-u-s-business-faces-growth-headwinds" })] },
+    post167: { after: 5, quotes: [makeQuote("CFO view", { text: "gross margin can fluctuate from quarter-to-quarter as we balance ongoing efficiency improvements with scaling AI usage", source: "Michelle Chang, Zoom CFO", sourceUrl: "https://www.theglobeandmail.com/investing/markets/stocks/ZM/pressreleases/8986869/zoom-zm-q3-2027-earnings-call-transcript" }), makeQuote("CEO view", { text: "the AI token cost for sure is up and up, right, given all the AI innovations", source: "Eric Yuan, Zoom CEO", sourceUrl: "https://www.theglobeandmail.com/investing/markets/stocks/ZM/pressreleases/8986869/zoom-zm-q3-2027-earnings-call-transcript" })] },
+    post166: { after: 6, quotes: [makeQuote("Publisher view", { text: "AI search isn’t worth chasing yet.", source: "Search Engine Land", sourceUrl: "https://searchengineland.com/ai-search-traffic-by-industry-502977" }), makeQuote("Analytics view", { text: "AI referrals tell you how many people clicked through to your website.", source: "SE Ranking", sourceUrl: "https://visible.seranking.com/blog/ai-traffic-adoption-study" })] },
+    post165: { after: 6, quotes: [makeQuote("Strategist view", { text: "I wouldn't view Anthropic's IPO as a verdict on AI, but the reception can give us another indication of investors' appetite for the AI theme after what's been a challenging few weeks", source: "Sam Grelck, Truist, via CBS News", sourceUrl: "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai" }), makeQuote("Analyst view", { text: "I think it's a vote of confidence for the market relative to the tech trade", source: "Dan Ives, Wedbush, via CBS News", sourceUrl: "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai" })] },
+    post164: { after: 5, quotes: [makeQuote("Press view", { text: "The sale is a costly retreat for Intuit, which paid $12 billion for Mailchimp in 2021 in a push beyond its core tax and accounting businesses.", source: "CNBC", sourceUrl: "https://www.cnbc.com/2026/11/19/intuit-mailchimp-sale-bending-spoons.html" }), makeQuote("Company view", { text: "Until the deal closes in early 2027, Mailchimp remains a part of Intuit.", source: "Mailchimp", sourceUrl: "https://mailchimp.com/newsroom/intuit-mailchimp-bendingspoons" })] },
+    post163: { after: 6, quotes: [makeQuote("Microsoft view", { text: "Agent 365 Business Analytics gives leaders a clear view of what their AI is costing and what it is delivering, from task success to hours assisted.", source: "Microsoft", sourceUrl: "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust" }), makeQuote("Practitioner view", { text: "Several data protections are dated, not shipped.", source: "Power Platform Engineer", sourceUrl: "https://powerplatformengineer.com/microsoft-ignite-2026-announcements-guide" })] },
+    post162: { after: 5, quotes: [makeQuote("HubSpot view", { text: "Every HubSpot seat comes with enough headless access to complete your everyday work from Claude or ChatGPT, at no additional cost.", source: "HubSpot", sourceUrl: "https://www.hubspot.com/company-news/pricing-headless" }), makeQuote("Industry view", { text: "HubSpot says activity in this new environment will consume Credits, but it hasn't announced when the environment will launch or what individual activities will cost.", source: "Subscription Insider", sourceUrl: "https://www.subscriptioninsider.com/blog/hubspot-draws-a-pricing-line-for-outside-ai-agents" })] },
+    post161: { after: 6, quotes: [makeQuote("Company view", { text: "As the market matures and additional sources of capital become available, we are rigorously evaluating future investments, commitments, and guarantees", source: "Colette Kress, Nvidia CFO, via Yahoo Finance", sourceUrl: "https://finance.yahoo.com/technology/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html" }), makeQuote("Market view", { text: "The Bank of Nvidia needs a bigger vault.", source: "Jared Blikre, Yahoo Finance", sourceUrl: "https://finance.yahoo.com/technology/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html" })] },
+    post160: { after: 6, quotes: [makeQuote("State view", { text: "The law is simple: Don’t do things that can hurt people without proper safeguards in place.", source: "Rob Bonta, California Attorney General", sourceUrl: "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over" }), makeQuote("OpenAI view", { text: "appears to single out OpenAI over a challenge that's been identified by every major AI lab", source: "Drew Pusateri, OpenAI, via BBC", sourceUrl: "https://www.bbc.com/news/articles/c6wy4xv2mxglo" })] },
+    post159: { after: 5, quotes: [makeQuote("OpenAI view", { text: "This gives businesses a new way to provide information to ChatGPT, helping people explore products and services using the most accurate and up-to-date details.", source: "OpenAI", sourceUrl: "https://openai.com/index/introducing-businesses-chatgpt" }), makeQuote("Practitioner view", { text: "OpenAI says claiming gives no guarantee of more visibility, and ads do not change ChatGPT's own answers.", source: "male-b", sourceUrl: "https://male-b.com/blog/claim-your-business-on-chatgpt" })] },
+    post158: { after: 6, quotes: [makeQuote("Meta view", { text: "to improve compute cost efficiency by more than 10x over the next year, driven by better utilization of off-peak capacity, more efficient models, and inference optimization.", source: "Susan Li, Meta CFO, via 24/7 Wall St.", sourceUrl: "https://247wallst.com/investing/2026/11/12/meta-is-handing-its-ai-data-center-buildout-to-an-amazon-veteran" }), makeQuote("Skeptic view", { text: "Watch ROIC crash", source: "Michael Burry, via Tech Times", sourceUrl: "https://www.techtimes.com/articles/330538/20261112/meta-infrastructure-chief-santosh-janardhan-steps-down-aws-hire-dave-brown-takes-over-data-centers.htm" })] },
+    post157: { after: 5, quotes: [makeQuote("HubSpot view", { text: "Chapter three is building the customer relationship harness that will enable millions to grow better.", source: "Brian Halligan, HubSpot", sourceUrl: "https://www.hubspot.com/company-news/leadership-transition" }), makeQuote("Outgoing CEO view", { text: "The headwinds we saw in Q2 continued and became more pronounced in Q3.", source: "Yamini Rangan, via CFO Dive", sourceUrl: "https://www.cfodive.com/news/hubspot-names-new-ceo-cfo-company-re-founding/874544" })] },
+    post156: { after: 6, quotes: [makeQuote("Vendor view", { text: "Enterprises have become effective at deploying AI agents. Running them is the hard part", source: "Sanjeev Vohra, Genpact", sourceUrl: "https://www.prnewswire.com/news-releases/79-of-enterprises-report-ai-agents-in-production-but-only-15-have-fully-tied-ai-investment-to-pl-outcomes-302937385.html" }), makeQuote("Researcher view", { text: "Freed time is not freed capacity until someone owns where it goes", source: "Elena Christopher, Genpact, via Newsweek", sourceUrl: "https://www.newsweek.com/genpact-ai-study-autonomy-dividend-sanjeev-vohra-12683873" })] },
     post155: { after: 6, quotes: [makeQuote("Allstate view", { text: "We will be available to all personal agents.", source: "Tom Wilson, Allstate, via CIO Dive", sourceUrl: "https://www.ciodive.com/news/insurers-race-capture-value-agentic-ai/874047/" }), makeQuote("Manulife view", { text: "Becoming an AI-powered organization is key to improving experiences", source: "Phil Witherington, Manulife, via CIO Dive", sourceUrl: "https://www.ciodive.com/news/insurers-race-capture-value-agentic-ai/874047/" })] },
     post154: { after: 6, quotes: [makeQuote("Company view", { text: "Business growth capturing AI inference demand", source: "KDDI results presentation, via FourWeekMBA", sourceUrl: "https://fourweekmba.com/ai-kddi-says-60-of-new-data-center-orders-are-for-ai-inference/" }), makeQuote("Analyst caveat", { text: "The presentation does not say how the 60% is measured", source: "FourWeekMBA", sourceUrl: "https://fourweekmba.com/ai-kddi-says-60-of-new-data-center-orders-are-for-ai-inference/" })] },
     post153: { after: 6, quotes: [makeQuote("Government view", { text: "It should never be the case that there's an argument that someone didn't know the computer was loaded", source: "Tony Burke, Home Affairs Minister, via ABC News", sourceUrl: "https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330" }), makeQuote("Researcher view", { text: "These companies are incredibly wealthy and it’s almost impossible to fine them enough", source: "Toby Walsh, AI researcher, via The Guardian", sourceUrl: "https://www.theguardian.com/technology/2026/nov/10/australia-manadatory-reporting-openai-medicare-hack" })] },

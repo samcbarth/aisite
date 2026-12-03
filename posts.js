@@ -7,6 +7,798 @@
  * here only - everything downstream regenerates.
  */
 const POSTS = {
+  post176: {
+    featured: false,
+    date: 'December 2, 2026', iso: '2026-12-02',
+    title: "The EU AI Act deadline most companies missed is today",
+    category: 'Security & Governance', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1774771759351-5ea38c80b041?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Today, December 2, the grace period ends for one of the EU AI Act's most practical rules. Under Article 50(2), providers of AI systems that generate text, images, audio or video must mark that output in a machine-readable way so it can be detected as AI-generated. Two new prohibitions also apply from today. If your company produces AI content for people in the EU, this is the date that matters this year.</p>
+
+      <p>A compliance guide from Regulation-AI.eu put it well: this is the nearest real deadline for most organisations, and it is the one the deferral headlines have obscured. Much of the coverage this autumn focused on the EU's omnibus package pushing back some high-risk system rules. That left many people with the impression that everything had been delayed. It had not.</p>
+
+      <h2>What the rule requires</h2>
+
+      <p><a href="https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act" target="_blank" rel="noopener noreferrer">The European Commission's guidance</a> states that machine-readable marks shall be embedded in synthetic content. In practice that means watermarks, metadata or similar signals that software can read, not just a visible label for people.</p>
+
+      <p>The main obligation sits with providers, the companies whose systems generate the content. OpenAI, Google, Anthropic, Microsoft, Adobe and others carry most of the technical burden. Deployers, the businesses that use those tools, have separate transparency duties, particularly around deepfakes and AI-generated text published to inform the public on matters of public interest.</p>
+
+      <h2>The two new prohibitions</h2>
+
+      <p>The same date brings two additions to the Act's list of banned practices. According to the Commission, prohibitions on AI used to generate or manipulate non-consensual intimate material and child sexual abuse material apply from December 2, 2026. These were added through the Digital Omnibus on AI, the same package that moved the high-risk deadlines back. Prohibited practices carry the Act's highest penalties, up to 35 million euros or 7% of worldwide annual turnover. For most businesses these rules do not touch daily work, but any company that offers image or video generation to users in the EU should confirm its safeguards cover both.</p>
+
+      <h2>What this means for a business using AI tools</h2>
+
+      <p>For most companies, the first step is to make sure your tools are doing their part. If your marketing team generates images, video or copy with AI, check that the tools you use embed marks in their output, and that your workflow does not strip them. Editing an image in another program, exporting it in a different format or copying text into a new document can remove metadata.</p>
+
+      <p>Second, review where AI-generated content reaches the public. Website copy, social posts, product imagery and email campaigns all count. Know which pieces were made with AI and which were not. That is easier to track as you go than to reconstruct later.</p>
+
+      <p>If your tools do not mark their output, ask the vendor when they will. A provider that cannot answer that question today is behind on a rule that is now in force.</p>
+
+      <p>Third, check your own disclosure duties. If you publish AI-generated content that could be mistaken for real people or events, the transparency obligations are stricter. When in doubt, label it. A short note that an image or article was made with AI help costs little and avoids a harder conversation later.</p>
+
+      <h2>A pattern across this month</h2>
+
+      <p>Looking back over the last few weeks, the same theme keeps returning. Google set retention limits for agents in Workspace. Privacy regulators asked for tighter logs and permissions. California sued over weak testing practice, which I covered in <a href="../california-is-suing-over-the-agents-that-got-out-of-the-test-lab/">California is suing over the agents that got out of the test lab</a>. Now the EU's content marking rule is live.</p>
+
+      <p>Each one asks a business to know a little more about how it uses AI than most do today. None of these is dramatic on its own. Together they mean AI use in a business now comes with real record-keeping. Which tools are used, what data they reach, what they produce and how it is labelled. Companies that keep a simple inventory of their AI tools will find each new rule easier to meet. If you want help building that inventory around your CRM and marketing stack, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">that is something I do</a>.</p>
+
+      <p>The deferrals were real, but they covered other parts of the Act. As Regulation-AI.eu noted, this was the nearest real deadline for most organisations, and it arrived today.</p>
+    `
+  },
+  post175: {
+    featured: false,
+    date: 'December 1, 2026', iso: '2026-12-01',
+    title: "AWS added a spending limit for every agent at re:Invent",
+    category: 'AI Cost & Infrastructure', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-costs',
+    image: 'https://images.unsplash.com/photo-1718227756483-c11c3d4eee42?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>The most practical announcement at AWS re:Invent this year was a budget control. In Matt Garman's keynote on December 1, AWS introduced Amazon Bedrock Gateway, which lets companies set dollar limits on AI spending per user, group or role, and route requests to cheaper models when a smaller one can do the job. AWS said smart routing can lower cost by 40% to 50%.</p>
+
+      <p><a href="https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman" target="_blank" rel="noopener noreferrer">tbreak's summary</a> captured the reason: agents can run up large bills quickly, and Bedrock Gateway is AWS's answer. AWS also announced identity and access controls built for agents, and a preview service called Greenlight that keeps agents within rules a company writes in plain language.</p>
+
+      <h2>Why spending limits come first</h2>
+
+      <p>Every large platform has now added some form of AI cost control. HubSpot put caps on credits, which I covered in <a href="../hubspot-put-a-ceiling-on-the-ai-bill/">HubSpot put a ceiling on the AI bill</a>. Microsoft added cost management to Agent 365, covered in <a href="../microsoft-wants-the-cost-of-every-agent-on-one-screen/">Microsoft wants the cost of every agent on one screen</a>. AWS is now doing the same at the infrastructure layer.</p>
+
+      <p>The pattern is not a coincidence. An agent is software that decides how many steps to take. A loop that goes wrong, a prompt that triggers a long research task, or a scheduled job run against too many records can spend real money in hours. Per-user and per-role limits turn that risk into something a finance team can plan for.</p>
+
+      <h2>The routing claim</h2>
+
+      <p>Smart routing sends each request to the cheapest model that can handle it. A simple classification task goes to a small model. A complex reasoning task goes to a large one. Done well, this is the single biggest cost lever most companies have, because a large share of everyday AI work does not need the most capable model.</p>
+
+      <p>The 40% to 50% figure deserves care. A recap from the AWS Builders community on dev.to says it directly: the numbers come from AWS and its customers, so test with your own data before deciding. Savings depend entirely on your mix of tasks. A team doing mostly simple lookups will save more. A team doing mostly complex analysis will save less, and may see quality drop if routing is too aggressive.</p>
+
+      <p>The identity piece may matter more over time than the spending limits. Until recently, most agents ran under a person's credentials or a shared service account. That made it hard to tell what the agent did versus what the person did, and hard to give the agent narrower rights than its owner. AWS treating agents as identities with their own permissions follows the same direction as Microsoft's Agent 365 and the privacy regulators' guidance. Greenlight adds rules the agent cannot change on its own. For businesses, the lesson is the same whichever platform they use: an agent should be a named thing with its own access and its own budget, not a borrowed login. Dollar limits per group also let each department see its own AI cost instead of one shared bill.</p>
+
+      <h2>How to use this, even off AWS</h2>
+
+      <p>Most small and mid-sized companies do not build directly on Bedrock. They use AI inside tools like HubSpot, Microsoft 365 or Google Workspace. The ideas still apply.</p>
+
+      <p>Give each AI-using team or role a budget, even a rough one. Know who can raise it. Review actual spending monthly against that budget.</p>
+
+      <p>Ask your vendors whether they route requests to different models and whether you can control it. Some tools let you choose a model per feature. Picking a smaller model for routine work is often the easiest saving available.</p>
+
+      <p>Treat agents as their own users. Give them their own credentials and their own limits, separate from the person who set them up. That makes both spending and activity easier to track, and it matches what privacy regulators asked for in the resolution I covered in <a href="../privacy-regulators-want-ai-agents-to-log-less-and-ask-more/">Privacy regulators want AI agents to log less and ask more</a>.</p>
+
+      <p>If your AI spending is spread across tools and nobody owns the total, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">pulling it into one view</a> is the first step. AWS has built a good control for its own customers. The builders' advice about testing savings on your own data is the right way to read every vendor's numbers this season.</p>
+    `
+  },
+  post174: {
+    featured: false,
+    date: 'November 30, 2026', iso: '2026-11-30',
+    title: "Privacy regulators want AI agents to log less and ask more",
+    category: 'Security & Governance', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1769794371007-9bf419217727?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>The world's data protection authorities have started writing down what they expect from AI agents. In November the Global Privacy Assembly, a global network of privacy regulators, adopted a <a href="https://globalprivacyassembly.com/wp-content/uploads/2026/11/Resolution-on-Privacy-protective-Agentic-AI.pdf" target="_blank" rel="noopener noreferrer">resolution on privacy-protective agentic AI</a>. The U.S. Federal Trade Commission abstained. The resolution is not binding law, but it signals the questions regulators will ask when an agent mishandles personal data.</p>
+
+      <p>One theme runs through it. Agents see a lot, act on a lot and record a lot, and each of those creates privacy risk.</p>
+
+      <h2>Logs are the quiet risk</h2>
+
+      <p>The resolution draws attention to something most teams overlook. It recognizes that logs may contain prompts and sensitive personal data about users or third parties. When an agent reads a customer email, looks up a contact record and drafts a reply, its logs can end up holding all of that. Those logs are often kept longer, shared more widely and protected less carefully than the systems the data came from.</p>
+
+      <p>Logs are important for debugging and accountability. Australia's push for incident reporting, which I covered in <a href="../australia-wants-ai-agent-incidents-reported-not-found-later/">Australia wants AI agent incidents reported, not found later</a>, depends on them. The point is not to stop logging. It is to treat logs as personal data with their own retention and access rules. Many logging tools keep everything by default, so a retention rule usually has to be set on purpose.</p>
+
+      <h2>Permissions set to the task</h2>
+
+      <p>The other theme is access. Microsoft's own governance guidance says it well: agent permissions should reflect the actions the agent is authorized to perform, not the maximum access its platform supports. That sounds obvious. In practice, agents are often connected with an admin account or a broad API key because it is quicker to set up.</p>
+
+      <p>An agent that drafts follow-up emails does not need permission to delete contacts. An agent that summarizes tickets does not need access to billing. Each extra permission is a mistake waiting for the wrong prompt. Narrow access also helps after something goes wrong: an agent that can only touch a few objects can only cause limited damage, and reviewing what happened is far quicker.</p>
+
+      <h2>Why the FTC abstention matters less than it looks</h2>
+
+      <p>The U.S. regulator sitting this one out will get attention, but for many businesses it changes little. Companies with customers in Europe, the UK, Canada, Australia and elsewhere answer to data protection authorities that belong to the Assembly, and those authorities tend to draw on its resolutions when they write guidance. Several U.S. states are also adding rules on automated decision-making. A business that sets up its agents to meet the stricter standard once will not need to rebuild them for each market. Treating the resolution as a preview of future questions is more useful than treating it as optional because one agency abstained.</p>
+
+      <h2>What this means for a business running agents</h2>
+
+      <p>Even without a binding rule, the resolution gives a reasonable checklist. For each agent connected to customer data, ask four questions.</p>
+
+      <p>What personal data can it reach, and does it need all of it? Trim access to the fields and objects the task uses.</p>
+
+      <p>Where do its logs go, who can read them, and how long are they kept? Set a retention period and stick to it.</p>
+
+      <p>Can a person see what it did and undo it? An agent that changes CRM records should leave a trail a human can review.</p>
+
+      <p>Would a customer be surprised to learn an agent handled their data this way? If the answer is yes, your privacy notice or your setup needs work.</p>
+
+      <p>Google is already enforcing a version of the retention idea for Workspace, with a 30-day limit on data agents derive, which I wrote about in <a href="../google-set-new-rules-for-ai-agents-that-read-your-workspace/">Google set new rules for AI agents that read your Workspace</a>. Platforms and regulators are moving in the same direction from different starting points.</p>
+
+      <p>If you run agents inside HubSpot or connected to it, reviewing user roles, private app scopes and connected tools is the practical place to start, and <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">it is work I do for clients</a>. The resolution's concern about logs is a useful reminder that the data an agent leaves behind deserves the same care as the data it was given.</p>
+    `
+  },
+  post173: {
+    featured: false,
+    date: 'November 29, 2026', iso: '2026-11-29',
+    title: "Email gets harder to measure when AI reads it first",
+    category: 'RevOps & Ops', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1511771983947-d0a43a94f18b?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Email marketing is heading into 2027 with weaker signals and tougher inbox filters. <a href="https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027" target="_blank" rel="noopener noreferrer">MarTech's look ahead</a> cites Validity data showing Gmail inbox placement fell 10% this year. The bigger issue is why. AI tools now read, sort and summarize email for many people, which means opens and clicks tell senders less than they used to.</p>
+
+      <p>Guy Hanson of Validity put it plainly. As AI finds and acts on information without subscribers needing to open or click, the engagement signals mailbox providers use to judge sender reputation are becoming less reliable.</p>
+
+      <h2>Why opens and clicks are fading</h2>
+
+      <p>Open rates were already unreliable after privacy changes that preload images. Now there is another layer. Gmail, Outlook and other clients summarize messages and surface key details in the inbox view. A subscriber might get what they needed from the summary and never open the email. An AI assistant might read the message on someone's behalf and act on it.</p>
+
+      <p>From the sender's side, that looks like lower engagement. From the mailbox provider's side, it creates a harder job deciding which senders people actually value. The result is filters that lean more heavily on other signals, such as complaint rates, list quality and whether people reply or move messages out of spam.</p>
+
+      <p>For B2B senders this matters as much as for retail. Sales sequences, newsletters and nurture emails all rely on opens and clicks to decide who gets the next message, and lead scoring often gives points for opens. If an assistant reads a message and the person never opens it, the contact looks colder than they are. If a security scanner or AI tool opens every link to check it, the contact looks warmer than they are. Both errors already happen, and both get worse as more inboxes are managed with AI help. Teams that score leads on email engagement should check how much weight those signals carry and whether they still line up with meetings and deals.</p>
+
+      <h2>More volume is the wrong answer</h2>
+
+      <p>Pierre Pignault of MailSoar made the obvious but important point. AI and automation let brands produce and send more emails than ever, but higher volume does not automatically mean better reach. If anything it is the reverse. Sending more to people who do not engage teaches filters to treat you as noise.</p>
+
+      <p>This lands at an awkward moment. Many teams have just added AI writing tools to their marketing stack and can now produce three times the content with the same staff. The temptation is to send it. The data says to send less, and to send it to the right people.</p>
+
+      <h2>What to change in your email program</h2>
+
+      <p>Clean your lists first. Remove contacts who have not engaged in a long time, and suppress hard bounces and role addresses. In HubSpot this is a saved list and a few suppression settings, and it often improves placement within weeks.</p>
+
+      <p>Measure further down the funnel. Replies, form submissions, meetings booked and revenue attributed to email are all sturdier than opens. If your email reports still lead with open rate, rebuild them around outcomes.</p>
+
+      <p>Write for summaries. If an AI tool is going to show a two-line version of your message, the subject line and first sentence need to carry the point. Bury the main offer in the fourth paragraph and the summary may miss it entirely. A plain subject line that says what the email is about gives a summary less room to get it wrong.</p>
+
+      <p>Check your sender setup. Gmail and Yahoo tightened their requirements for bulk senders in 2024, and mailbox providers have kept raising the bar since. Authentication records, a consistent sending domain and a clear unsubscribe path are all expected now. These are basics, and they are still missing in a surprising number of accounts I review.</p>
+
+      <p>The bot traffic problem I wrote about in <a href="../more-than-a-quarter-of-black-friday-traffic-was-bots/">More than a quarter of Black Friday traffic was bots</a> and this one share a root. Machines are now part of the audience, and the metrics built for people are bending under it. If your email reporting needs to be rebuilt around outcomes, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">I can help with that</a>. Validity's warning is that the signals senders relied on are becoming less reliable. The response is to rely on better ones, not to send more.</p>
+    `
+  },
+  post172: {
+    featured: false,
+    date: 'November 28, 2026', iso: '2026-11-28',
+    title: "More than a quarter of Black Friday traffic was bots",
+    category: 'RevOps & Ops', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1546776230-bb86256870ce?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>On the busiest shopping day of the year, more than one in four visits to retail sites was not a person. <a href="https://chainstoreage.com/black-friday-breaks-records-and-forecasts-online-spend" target="_blank" rel="noopener noreferrer">Chain Store Age, citing Salesforce data</a>, reported that bot traffic share reached 27% on Black Friday, led by Meta and Google. For anyone who builds reports from web traffic, that is a problem worth taking seriously.</p>
+
+      <p>Yesterday I wrote about Adobe's finding that AI-referred shoppers converted 68% better, in <a href="../shoppers-who-came-from-ai-converted-68-better-on-black-friday/">Shoppers who came from AI converted 68% better on Black Friday</a>. The bot number is the other side of the same shift. More of the web is now read by machines, some on behalf of shoppers and some for the platforms that run them.</p>
+
+      <h2>Not all bots are the same</h2>
+
+      <p>The 27% figure covers several kinds of traffic. Search engine crawlers index pages. AI companies crawl to train and update models. Shopping agents check prices and stock on behalf of a person. Some bots scrape for competitors or resellers. A few are malicious.</p>
+
+      <p>Meta and Google leading the list suggests much of it is platform crawling, which is not harmful in itself. It still inflates visit counts, distorts engagement metrics and can make a campaign look better or worse than it was.</p>
+
+      <h2>The measurement problem</h2>
+
+      <p>MarketingProfs put the other half of the issue clearly. Existing analytics can misclassify AI-assisted purchases as search or direct traffic, hiding the contribution of conversational tools and agents. So the reports are wrong in two directions at once. Bots add traffic that is not people. Real people who used AI get credited to the wrong channel.</p>
+
+      <p>If you run a marketing team, that means your conversion rates, cost per visit and channel comparisons all carry more noise than they did a year ago. If you run sales, it means lead source fields may be less reliable for anyone who did their research through an assistant.</p>
+
+      <p>The effect is not limited to retail. Any business with a website gets crawled, and B2B sites can be crawled heavily because their pages answer the kinds of questions people ask assistants. A pricing page, a comparison article or a help center can draw a steady stream of automated visits that look like interest. If that traffic feeds into lead scoring, for example by counting page views on known contacts or company visits from reverse IP tools, scores can drift upward for reasons that have nothing to do with buying intent. Sales teams then chase accounts that were only visited by a machine.</p>
+
+      <h2>What a cleaner report looks like</h2>
+
+      <p>Start by separating known bots. Most analytics tools have bot filtering, and it is worth checking that it is on and current. Then look at your top landing pages for sessions with zero engagement, odd geographies or very short visits in bulk. Those are often crawlers that the filter missed. A short list of excluded sources, reviewed each quarter, keeps the reports honest without much effort.</p>
+
+      <p>Next, shift weight from traffic metrics to outcome metrics. Visits and page views are the easiest numbers for bots to inflate, and the hardest to clean after the fact. Form submissions, meetings booked, purchases and pipeline created are much harder to fake. A dashboard that leads with outcomes is more trustworthy now than one that leads with sessions.</p>
+
+      <p>In HubSpot, that means building reports on contacts, deals and revenue rather than on raw page views. It also means looking at original source alongside self-reported attribution on forms. If a prospect tells you they found you through ChatGPT and analytics says direct, believe the prospect and record both.</p>
+
+      <p>Finally, decide which bots you want. Blocking AI crawlers entirely can keep your business out of AI answers. Allowing everything can strain your site and muddy your data. Most businesses should allow the major search and AI crawlers, block obvious scrapers, and review the list a few times a year. Your robots.txt file and your hosting or CDN settings are where those choices live.</p>
+
+      <p>If your reporting has drifted into a mix of real and machine traffic, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">cleaning it up</a> is usually a few days of work, not a rebuild. The 27% figure will likely grow. Reports that already separate people from machines will hold up better when it does.</p>
+    `
+  },
+  post171: {
+    featured: false,
+    date: 'November 27, 2026', iso: '2026-11-27',
+    title: "Shoppers who came from AI converted 68% better on Black Friday",
+    category: 'AI Adoption', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-adoption',
+    image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Visitors who arrived at retail sites from AI tools on Black Friday were far more likely to buy than everyone else. <a href="https://chainstoreage.com/black-friday-breaks-records-and-forecasts-online-spend" target="_blank" rel="noopener noreferrer">Chain Store Age, reporting Adobe's data</a>, said AI site traffic converted 68% better than non-AI traffic, and Adobe found 126% more revenue per visit from those shoppers.</p>
+
+      <p>It is a striking number. CMSWire's coverage added the right caution: the conversion data comes with limits. Both points are worth holding at once.</p>
+
+      <h2>Why AI visitors convert better</h2>
+
+      <p>The likely explanation is simple. Someone who asks an assistant to compare three coffee grinders under $200 and then clicks through to one of them has already done most of their research. They arrive ready to decide. A person browsing from a social post or a broad search is earlier in the process.</p>
+
+      <p>That matches the traffic benchmarks I covered earlier this week in <a href="../ai-search-sends-2-3-visits-for-every-100-from-google/">AI search sends 2.3 visits for every 100 from Google</a>. AI referrals are a small share of traffic for most sites, but the visits that do arrive tend to come late in the buying process. Black Friday is the most intense version of that pattern.</p>
+
+      <h2>The limits</h2>
+
+      <p>A few things keep this from being the whole story. AI traffic is still a small slice of total visits, so a high conversion rate on a small base does not mean AI drove most sales. People who use AI assistants for shopping may also differ from the average shopper in ways that make them more likely to buy anyway. And attribution is messy. Someone who researched in ChatGPT and then typed the store's address directly will show up as direct traffic, not AI.</p>
+
+      <p>Salesforce's data from the same weekend also showed that bots made up a large share of retail traffic, which makes clean measurement even harder. I will come back to that tomorrow.</p>
+
+      <p>Even with those limits, the direction is consistent across sources. Adobe, Salesforce and the traffic studies published this month all point the same way: AI tools send a small but growing number of visitors, and those visitors are further along when they arrive. Retailers have seen something similar before with comparison shopping sites and review platforms, which also sent smaller volumes of well-researched buyers. The difference now is that the assistant often summarizes the options itself, so the shopper may never see a full comparison page. Whatever the assistant said about your product is the version they bring to your site.</p>
+
+      <h2>What a retailer or B2B seller should take from it</h2>
+
+      <p>The practical lesson is not to pour money into AI channels. It is to make sure that when an assistant sends someone your way, the page they land on matches what they were told.</p>
+
+      <p>That starts with product and service information that is complete, current and consistent. Prices, availability, specs, shipping terms. Assistants pull from your site, from product feeds and from listings like ChatGPT's Business Hub, which I wrote about in <a href="../chatgpt-now-has-a-business-listing-claim-yours-before-it-describes-you/">ChatGPT now has a business listing</a>. If those sources disagree, the shopper finds out at the worst moment, usually at checkout or on the first sales call.</p>
+
+      <p>For B2B companies the same logic applies to service pages and pricing. If an assistant tells a prospect you work with companies of their size and your site says otherwise, you lose them. Clear, specific pages beat clever ones when a machine is doing the first read, and they usually work better for people too.</p>
+
+      <p>Then measure it. Set up AI referrals as a separate source in your analytics and your CRM so you can compare their conversion rate to other channels over a few months. Track revenue per visit as well, since Adobe's revenue gap was larger than its conversion gap. In HubSpot that is a quick change to source tracking and a simple report. I walked through why it matters in <a href="../allstate-is-getting-ready-for-customers-who-send-a-bot-to-shop/">Allstate is getting ready for customers who send a bot to shop</a>, and <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">I set this up for clients</a> regularly.</p>
+
+      <p>Adobe's number will be quoted a lot this season. The useful reading is narrow: people who come from AI tools tend to know what they want. Make sure your site and your data tell them the same thing the assistant did.</p>
+    `
+  },
+  post170: {
+    featured: false,
+    date: 'November 26, 2026', iso: '2026-11-26',
+    title: "SAP may cut 10,000 jobs and the reason is still unclear",
+    category: 'Business & Markets', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1660496247667-3fb697c396af?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>SAP is weighing up to 10,000 job cuts, according to a Bloomberg report covered by TheStreet on November 26. SAP did not confirm a number. Its statement said only that the company continuously reviews its organization to ensure it remains aligned with its strategy and customer needs. It did not mention AI.</p>
+
+      <p>That silence is worth noticing. Over the past year companies have split into two camps when explaining cuts. Some name AI directly. Others go out of their way to avoid it. HubSpot did the second in October, as I wrote in <a href="../hubspots-layoff-memo-went-out-of-its-way-to-leave-ai-out/">HubSpot's layoff memo went out of its way to leave AI out</a>. SAP's statement sits closer to that camp, at least for now.</p>
+
+      <h2>Why the explanation matters</h2>
+
+      <p>A layoff tracker from StockTitan sums up the trade-off: naming AI in a layoff announcement can win over investors while pushing current and prospective employees away. Investors tend to read AI-driven cuts as a sign of future margins. Employees read them as a sign that their own role could be next.</p>
+
+      <p>For a company like SAP, both audiences matter a great deal. It sells enterprise software that runs finance, supply chain and HR for large organizations, and it is selling AI features on top of that. Telling customers that AI makes their teams more productive while telling employees their jobs are safe from the same tools is a hard message to hold together.</p>
+
+      <h2>What we actually know</h2>
+
+      <p>Not much yet. The figure comes from Bloomberg's sources, not from SAP. There is no confirmed timeline, no breakdown by region or function, and no statement about whether the cuts are tied to automation, to a shift in product focus or to slower growth. SAP has restructured before, and large software companies reshape teams regularly.</p>
+
+      <p>So it would be a mistake to treat this as proof that AI is replacing 10,000 people at SAP. It would also be a mistake to assume AI has nothing to do with it. The honest position is that the reason has not been stated.</p>
+
+      <p>There is a pattern worth noting in how these announcements are received. When a company ties cuts to AI, it is making a claim that its own products or internal tools can do work people used to do. For a vendor that sells AI to customers, that claim doubles as marketing. When a company avoids the link, it may be protecting morale, or the cuts may simply have other causes. Readers outside the company usually cannot tell which. The useful habit is to wait for the details: which functions are affected, what the company says it will invest in instead, and whether those plans match what it is selling to customers.</p>
+
+      <h2>What this means for SAP customers</h2>
+
+      <p>If your company runs on SAP, a reorganization of this size can affect support, account management and the pace of product changes. Those effects usually show up months after the announcement, not immediately.</p>
+
+      <p>It is a good moment to check who your contacts are at SAP and whether any open projects depend on specific people or teams. If you are in the middle of an implementation or upgrade, ask your partner or account team directly how the changes might affect timelines. Asking early is easier than finding out late.</p>
+
+      <h2>The broader lesson for smaller teams</h2>
+
+      <p>Most businesses reading this will never run a 10,000-person layoff. Many are asking a smaller version of the same question: if AI handles part of the work, what happens to the people who used to do it? The companies handling this well tend to decide in advance where the saved time goes, whether that is more customer contact, faster response, or work that was always pushed back.</p>
+
+      <p>That decision belongs in the plan before the tool is rolled out, not after. It also helps to tell the team early, since uncertainty about AI and jobs tends to fill any silence. If you are reworking roles around AI features in your CRM, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">I help teams map that out</a>. SAP's statement says it is aligning with strategy and customer needs. Whatever it decides, the way it explains the cuts will shape how its own people and its customers read the next year of its AI pitch.</p>
+    `
+  },
+  post169: {
+    featured: false,
+    date: 'November 25, 2026', iso: '2026-11-25',
+    title: "Google set new rules for AI agents that read your Workspace",
+    category: 'Security & Governance', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1762801157627-b59596439563?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Google has set firm rules for how AI agents can use data in Gmail, Drive, Calendar and the rest of Workspace. Under an AI Tools Addendum published November 24, agents must connect through Google's own MCP servers or command line tool starting February 1, 2027, rather than calling Workspace APIs directly. Data an agent derives from Workspace can be kept for 30 days at most. Billing for a new Scaled usage tier starts April 1, 2027.</p>
+
+      <p><a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html" target="_blank" rel="noopener noreferrer">Google's own announcement</a> is plain about the first rule: AI agents or similar tools must use MCP to access Workspace data, rather than calling Workspace REST APIs directly. MCP, the Model Context Protocol, is the standard many AI tools now use to connect to business systems.</p>
+
+      <h2>The 30-day rule is the bigger change</h2>
+
+      <p>The MCP requirement is mostly a technical shift for developers. The retention rule affects how AI tools work. A developer guide from Apidog spells it out: data an agent derives from Workspace, such as embeddings and memory indexes, cannot be kept longer than 30 days.</p>
+
+      <p>Many AI assistants build a searchable memory of your email and documents so they can answer questions faster and with more context. Under the new terms, that memory has to be rebuilt or expire on a rolling basis. Tools that promised to remember everything in your inbox will need to change how they store what they learn, or rely on fetching data fresh each time.</p>
+
+      <p>From a privacy angle this is a sensible limit. It means a third-party AI tool cannot quietly keep a permanent copy of a company's email in a different form. From a product angle it adds cost and complexity for tool makers, which may show up in their pricing.</p>
+
+      <h2>Who needs to act</h2>
+
+      <p>If your company uses Google Workspace and has connected any AI tool to it, someone should check which tools those are and how they connect. Admins can review third-party app access in the Workspace admin console. Look for tools with broad scopes on Gmail and Drive in particular.</p>
+
+      <p>For each one, ask the vendor two questions. Will you be connecting through Google's MCP servers or CLI by February 1? How will you handle the 30-day limit on derived data? A vendor that cannot answer clearly by now is a vendor to watch.</p>
+
+      <p>If your team has built its own scripts or automations that read Workspace data and feed it to an AI model, those may count as agents under the new terms. Review them before February rather than after something stops working.</p>
+
+      <p>It is also worth checking what your own team has connected informally. Many AI tools ask for Google access during sign-up, and people click through without thinking about it. An individual employee might have given a note-taking app or an email assistant broad read access to their mailbox. Under the new terms those tools will need to change how they connect, and some may stop working or ask users to reconnect. That moment is a good chance to decide which tools the company actually wants connected to its email and files, and to remove the rest. Admins should also check which usage tier their projects fall under before Scaled tier billing starts on April 1.</p>
+
+      <h2>The pattern across platforms</h2>
+
+      <p>Google is not alone in drawing these lines. HubSpot separated everyday AI use from heavier agent work and said the latter will cost credits, which I covered in <a href="../your-hubspot-seat-now-includes-some-claude-and-chatgpt-access/">Your HubSpot seat now includes some Claude and ChatGPT access</a>. Microsoft is building cost and access controls into Agent 365. Each platform is deciding how outside AI tools may use the data it holds, what they must go through, and what it costs.</p>
+
+      <p>For a business, that means the AI tools you connect to your core systems now come with platform rules as well as vendor terms. Keeping a short inventory of which AI tools connect to which systems, through which accounts and with what access, is becoming basic hygiene. If you want help building that inventory for your CRM and connected tools, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">that is work I do</a>.</p>
+
+      <p>Google has given developers just over two months to move to MCP and the 30-day limit. That is enough time for a planned change, and not much time for a surprise.</p>
+    `
+  },
+  post168: {
+    featured: false,
+    date: 'November 24, 2026', iso: '2026-11-24',
+    title: "Workday sold Flex Credits to more than 525 customers. Using them is next.",
+    category: 'AI Cost & Infrastructure', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-costs',
+    image: 'https://images.unsplash.com/photo-1758520144555-af04bf9ad3e2?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Workday is now selling AI the way many software companies will: as credits customers buy up front and spend as they go. On its November 24 earnings report, the company said more than 525 customers have licensed its Flex Credits, more than 250 of them in the last quarter, and that annual recurring revenue from its AI products passed $750 million. CEO Aneel Bhusri was also careful to say this is the early stage of the model.</p>
+
+      <p>MarketBeat summarized that clearly: Bhusri acknowledged the company is still in the early stages of its AI consumption model. A StockStory analysis on TradingView said management saw early signs of better engagement and monetization, but cautioned that broader adoption will take time.</p>
+
+      <h2>Licensed is not the same as used</h2>
+
+      <p>The most important word in Workday's numbers is licensed. A customer that buys Flex Credits has committed to spend on AI. That is good for Workday's revenue planning. Whether those credits turn into agents running payroll checks, recruiting workflows or finance close tasks is a separate question, and it is the one that decides whether the customer renews at a higher level.</p>
+
+      <p>This is the same gap Genpact found across large companies this month, which I covered in <a href="../79-have-agents-in-production-15-can-find-them-on-the-p-l/">79% have agents in production. 15% can find them on the P&amp;L.</a> Buying AI capacity is a purchasing decision. Using it well is an operations project.</p>
+
+      <p>Workday gave other signs of how broad AI buying already is. <a href="https://futurumgroup.com/insights/workday-q3-fy-2027-earnings-ai-arr-tops-750m" target="_blank" rel="noopener noreferrer">Futurum's summary of the call</a> notes that more than half of the quarter's new AI contract value came from products Workday built itself and from Flex Credits. <a href="https://stocknow.ai/en/calls/w2jww34j3gy7u57md3vgidsn/wday_q3-2027-earnings-call" target="_blank" rel="noopener noreferrer">Another call summary</a> puts the share of Workday customers licensed for at least one AI solution at roughly 30%, up from 12% a year earlier. Those are purchase numbers again. They show strong interest and a willingness to commit budget. They do not show how much of the licensed capacity is being put to work.</p>
+
+      <h2>Why vendors like credits</h2>
+
+      <p>Credit models solve a real problem for software companies. Seat pricing assumes each user costs roughly the same to serve. AI does not work that way. One user might run a few prompts a week while another runs agents that process thousands of records a day. Credits let the vendor charge closer to what it actually costs to serve each customer.</p>
+
+      <p>HubSpot moved to credits for its AI features. Microsoft sells Copilot capacity in similar ways. Workday's Flex Credits fit the same pattern. For the vendor, it means revenue that grows with usage. For the customer, it means a budget that can grow faster than planned if nobody is watching.</p>
+
+      <h2>How to manage a credit budget</h2>
+
+      <p>If you buy AI credits from any vendor, treat them like a shared utility rather than a license. Someone should own the balance. That person should see a monthly report of how many credits were used, by which feature or team, and what was produced.</p>
+
+      <p>Before you buy more, look at what you used. Most vendors can give you a usage export if the dashboard does not show enough detail. A large unused balance usually means the AI features were bought before anyone redesigned the work around them. A balance that runs out early usually means a few automated jobs are consuming most of it, and those jobs deserve a closer look.</p>
+
+      <p>Set alerts. Most credit systems now let you set a limit or a warning threshold, and it usually takes only a few minutes. HubSpot added this, as I wrote in <a href="../hubspot-put-a-ceiling-on-the-ai-bill/">HubSpot put a ceiling on the AI bill</a>. Use it, even if the limit is generous at first.</p>
+
+      <p>Finally, tie each credit-consuming feature to one result. Faster time to hire, fewer manual corrections in payroll, shorter close cycles. If nobody can name the result, the credits are buying activity, not outcomes.</p>
+
+      <p>None of this is unique to Workday or to HR software. It is the shape of AI pricing across business tools, and <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">setting up the reporting to watch it</a> is easier before the bills grow than after. Workday's own leadership is telling investors the consumption model is early. Customers should take the same view and build the habits now, while balances are still small.</p>
+    `
+  },
+  post167: {
+    featured: false,
+    date: 'November 23, 2026', iso: '2026-11-23',
+    title: "Zoom kept its margin while its AI token bill kept rising",
+    category: 'AI Cost & Infrastructure', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-costs',
+    image: 'https://images.unsplash.com/photo-1766074903112-79661da9ab45?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Zoom's latest quarter is a clean example of the trade every software company now faces with AI. Usage is growing, and so is the cost of serving it. Zoom <a href="https://www.morningstar.com/news/globe-newswire/9883693/zoom-communications-reports-financial-results-for-the-third-quar" target="_blank" rel="noopener noreferrer">reported third-quarter revenue</a> of $1,290.6 million on November 23, up 4.9% year over year, with Enterprise revenue up 8.6%. On the earnings call it put gross margin at 81.1%, helped in part by work to reduce what it spends on AI tokens.</p>
+
+      <p>Both executives were direct about the tension. <a href="https://www.theglobeandmail.com/investing/markets/stocks/ZM/pressreleases/8986869/zoom-zm-q3-2027-earnings-call-transcript" target="_blank" rel="noopener noreferrer">According to the call transcript</a>, CFO Michelle Chang said gross margin can move from quarter to quarter as Zoom balances efficiency improvements against growing AI usage. CEO Eric Yuan said plainly that token costs keep going up given all the new AI features.</p>
+
+      <h2>What a token cost is</h2>
+
+      <p>Every time an AI model reads text or writes text, the provider counts tokens, which are small chunks of words. Meeting summaries, live translation, chat answers from a virtual agent, all of it is measured in tokens. A company like Zoom either pays a model provider for those tokens or pays for the hardware to run its own models. Either way, the cost rises as customers use the features more.</p>
+
+      <p>Traditional software has a nice property. Once it is built, serving one more customer costs very little. AI features do not work that way. Every summary has a running cost. That is why margin has become a standard question on software earnings calls, and why executives now talk about token optimization the way they used to talk about hosting costs.</p>
+
+      <h2>How Zoom is holding the line</h2>
+
+      <p>An 81.1% gross margin is healthy for a company in this position. Zoom gets there by routing tasks to smaller, cheaper models where they work well enough, caching results that do not need to be generated twice, and generally doing more with each token. That is the same playbook Meta's CFO described when she set a goal of improving compute cost efficiency more than tenfold, which I covered in <a href="../meta-handed-its-ai-buildout-to-a-cloud-operator/">Meta handed its AI buildout to a cloud operator</a>.</p>
+
+      <p>The risk is in Chang's own phrasing. Margins can fluctuate. If usage grows faster than efficiency improves, costs catch up. Vendors in that position generally do one of three things: limit free usage, introduce credits or consumption pricing, or raise list prices. Most are doing some mix of all three.</p>
+
+      <p>Zoom's position also shows why AI features get packaged the way they do. Its AI Companion was introduced at no extra cost on paid plans, which helped adoption. As usage grows, the cost of that promise grows with it. Vendors that included AI for free early on now have to decide whether to keep absorbing the cost, add usage limits, or create paid tiers for heavier features. Zoom has not announced changes to AI Companion pricing. The CFO's comment on margin is still worth noting, because it tells you the company is watching that balance closely.</p>
+
+      <h2>Why this matters to a Zoom customer</h2>
+
+      <p>If your company relies on Zoom's AI Companion or virtual agents, the near-term picture is stable. Zoom is profitable, growing in AI and managing costs. Over a longer period, expect AI features to be packaged more carefully, with clearer limits on what is included in each plan.</p>
+
+      <p>The same applies to every other tool in your stack that has added AI. It is worth asking your vendors three questions at renewal. Which AI features are included in our current plan, and with what limits? What happens if we exceed them? Can the terms change during the contract? The answers tell you how much of your AI usage is truly fixed in price and how much is exposed.</p>
+
+      <p>On your own side, look at which AI features your team actually uses. Meeting summaries that nobody reads are a cost to the vendor today and may be a cost to you later. If you run HubSpot, the same thinking applies to credits. I wrote about how HubSpot caps that spend in <a href="../hubspot-put-a-ceiling-on-the-ai-bill/">HubSpot put a ceiling on the AI bill</a>, and <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">I help teams set those limits</a> sensibly.</p>
+
+      <p>Zoom's quarter shows that a company can grow AI usage fast and still protect its margin, for now. Yuan said token costs keep rising, and the company's plan is to keep getting more efficient faster than that.</p>
+    `
+  },
+  post166: {
+    featured: false,
+    date: 'November 22, 2026', iso: '2026-11-22',
+    title: "AI search sends 2.3 visits for every 100 from Google",
+    category: 'AI Adoption', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-adoption',
+    image: 'https://images.unsplash.com/photo-1619462572322-a28a773cbed5?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>For most websites, AI search is still a small traffic source. <a href="https://searchengineland.com/ai-search-traffic-by-industry-502977" target="_blank" rel="noopener noreferrer">Search Engine Land's analysis of Ahrefs data</a>, covering sites through November 9, puts the median at 2.3 visits from AI tools for every 100 visits from organic search. The same study found that business software sites are the exception, with a median closer to 7.3%, and that AI visits to transactional sites rose 78%.</p>
+
+      <p>The article's headline conclusion is blunt: AI search is not worth chasing yet. I think that is right as a traffic statement and incomplete as a business one.</p>
+
+      <h2>What the numbers say</h2>
+
+      <p>A median of 2.3 per 100 means that for a typical site, Google and other traditional search engines still send far more visitors than ChatGPT, Gemini, Perplexity and Claude combined. If your marketing team is being asked to rebuild its whole content plan around AI answers, these numbers argue for patience.</p>
+
+      <p>The industry split is the more useful part. B2B software sites see roughly three times the median share. That fits how people research software now. Someone comparing CRMs or project tools asks an assistant to narrow the list, then clicks through to two or three vendors. The traffic is small but late in the buying process.</p>
+
+      <p>The 78% rise in AI visits to transactional sites points the same way. People are using assistants to find things they intend to buy, not just to read about topics. That links to what Adobe reported for Black Friday, and to the Allstate story I covered in <a href="../allstate-is-getting-ready-for-customers-who-send-a-bot-to-shop/">Allstate is getting ready for customers who send a bot to shop</a>.</p>
+
+      <h2>What the numbers miss</h2>
+
+      <p>SE Ranking makes a fair point about measurement. AI referrals tell you how many people clicked through to your website. They do not tell you how many people read an answer that mentioned you and then searched your name, called you or showed up in a sales meeting already convinced. Some of that shows up later as direct or branded search traffic, which analytics tools do not credit to AI at all.</p>
+
+      <p>So the honest summary is this. AI search sends little traffic. It may influence more decisions than the traffic suggests. Nobody can measure that second part precisely yet.</p>
+
+      <p>There is also the reverse problem. Some traffic labelled as coming from AI tools is not a person at all, but an agent or crawler fetching a page to answer a question. Analytics tools are still catching up on how to separate the two. That means even the 2.3 figure is an estimate with noise on both sides, which is another reason to judge the channel by leads and sales rather than visits.</p>
+
+      <h2>What I would do with this</h2>
+
+      <p>Start by measuring what you can. In Google Analytics, HubSpot or whatever you use, set up a channel or source group for AI referrals so the number is visible on its own line instead of buried in referral traffic. Check it monthly, and give it at least two quarters before drawing conclusions, since a single month of AI referrals is usually too small to read. If you sell software, expect it to be higher than the median.</p>
+
+      <p>Next, add a field to your forms or your sales call notes that asks how people first heard about you, with an AI assistant as one of the choices. Self-reported attribution is imperfect, but it often catches what analytics misses. In HubSpot this is a simple property on the contact, and it becomes useful reporting within a quarter.</p>
+
+      <p>Then make sure what AI tools say about you is accurate. Claim your profile in ChatGPT's Business Hub, which I covered in <a href="../chatgpt-now-has-a-business-listing-claim-yours-before-it-describes-you/">ChatGPT now has a business listing</a>. Keep your own website clear about what you do, who you serve and what you charge. Assistants draw on the same public pages people do.</p>
+
+      <p>What I would not do is shift a large share of budget away from search or other proven channels based on this data. The numbers do not support it yet. If you want help setting up reporting that separates AI-sourced leads from everything else, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">that is a quick win in most HubSpot portals</a>. Search Engine Land's advice not to chase AI search yet is sound, as long as you are measuring it while you wait.</p>
+    `
+  },
+  post165: {
+    featured: false,
+    date: 'November 21, 2026', iso: '2026-11-21',
+    title: "Anthropic rose 17% on day one, then the Nasdaq fell 5%",
+    category: 'Business & Markets', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1739197541059-2f4abf15f958?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Anthropic's stock market debut went well and the day after did not. The company priced its IPO at $83 a share on November 18, raised $81.3 billion, and closed its first trading day on November 19 at $97.17, up 17%. On November 20 the Nasdaq fell 5.28%. Those two facts together are a decent summary of where investor sentiment on AI sits at the end of 2026: eager and nervous at the same time.</p>
+
+      <p><a href="https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai" target="_blank" rel="noopener noreferrer">CBS News collected reactions</a> from the market side. Truist's Sam Grelck said the IPO should not be read as a verdict on AI, but that the reception would show investors' appetite for the AI theme after a challenging few weeks. Wedbush's Dan Ives called it a vote of confidence for the market relative to the tech trade.</p>
+
+      <h2>Why the next day matters as much</h2>
+
+      <p>A strong debut is partly a product of supply and demand. Shares are priced so the first day goes well. The Nasdaq drop the next day reflects something broader. It came after a month of mixed signals: HubSpot changing CEOs after AI pressure on its business, Nvidia's financing exposure, Meta spending ahead of its cash. I covered several of those in <a href="../nvidia-is-now-part-chipmaker-part-lender-to-its-own-customers/">Nvidia is now part chipmaker, part lender to its own customers</a>.</p>
+
+      <p>One day of trading proves very little. What it does show is that investors are still trying to decide whether today's AI spending will be paid back on the timeline the market has priced in. A large, well-received IPO and a sharp tech sell-off can both be true in the same week while that question is open.</p>
+
+      <p>Nvidia was at the center of that sell-off, falling 14% on the day according to <a href="https://men.industry.co.id/read/9894/nasdaq-plunges-528-a-day-after-anthropic-ipo-nvidia-falls-14" target="_blank" rel="noopener noreferrer">Industry.co.id's market report</a>, which also noted the drop erased the Nasdaq's gains for the year. That is a large move for the company most closely tied to AI spending, and it came three days after an earnings report that beat expectations. The market was not reacting to bad results. It was reacting to questions about how long the current level of spending can continue and who is paying for it, which is the same question behind the guarantees and receivables in Nvidia's report.</p>
+
+      <h2>What changes for people who use Claude at work</h2>
+
+      <p>For businesses, the practical change is that Anthropic now reports to public shareholders every quarter. That brings more disclosure about revenue, costs and growth. It also brings more pressure to show progress on margins, and pricing is one of the main ways a software company does that. Public companies also publish risk factors and other detail that private companies do not, which gives customers a clearer view of how the business makes and spends its money.</p>
+
+      <p>That does not mean prices will rise. It does mean pricing decisions will be made with an eye on quarterly results, which is true of every public software vendor you already buy from. HubSpot, Salesforce and Microsoft all work this way. Anthropic is joining that group.</p>
+
+      <p>It also matters for anyone using Claude through another product. HubSpot's new pricing, which I wrote about in <a href="../your-hubspot-seat-now-includes-some-claude-and-chatgpt-access/">Your HubSpot seat now includes some Claude and ChatGPT access</a>, depends on what it costs HubSpot and its customers to run those connections. Changes upstream tend to show up downstream eventually.</p>
+
+      <h2>A few sensible habits</h2>
+
+      <p>Do not pick AI tools based on stock moves. Share prices change daily for reasons that have little to do with whether a product fits your team. Pick them based on what they do for your team and what they cost to run. Keep a record of what you spend with each AI provider directly and through other products. Avoid building critical processes that only work with one model from one vendor if a reasonable alternative exists. Most of the large assistants now connect to the same business systems through standard protocols, which makes switching more realistic than it was a year ago.</p>
+
+      <p>If you are unsure how many AI tools your company uses and through which accounts, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">that inventory is a good first step</a>. Grelck's point is the right frame for business buyers too. The IPO is not a verdict on AI. It is a signal of appetite, and appetite changes faster than the work your team does with these tools every day.</p>
+    `
+  },
+  post164: {
+    featured: false,
+    date: 'November 20, 2026', iso: '2026-11-20',
+    title: "Mailchimp sold for less than a third of what Intuit paid",
+    category: 'Business & Markets', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1680160060358-412690918a43?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Intuit is selling Mailchimp to Bending Spoons for $3.68 billion, five years after paying $12 billion for it. The deal was announced November 19 and is expected to close in early 2027. For the millions of small businesses that run their email on Mailchimp, the price matters less than the buyer.</p>
+
+      <p>CNBC called the sale a costly retreat for Intuit, which bought Mailchimp in 2021 to grow beyond tax and accounting. The numbers explain why. Mailchimp's revenue fell 1% to $313 million in the most recent quarter. A product built for small business email had to compete with CRMs that include email, with cheaper specialist tools, and lately with AI features in nearly every marketing platform.</p>
+
+      <h2>Who Bending Spoons is</h2>
+
+      <p>Bending Spoons is an Italian company that buys established software businesses and runs them for profit. Its portfolio includes Evernote, Vimeo, WeTransfer, Eventbrite and Airtable. I wrote about the Airtable deal in <a href="../airtable-sold-the-bases-did-not-become-simple/">Airtable sold. The bases did not become simple.</a></p>
+
+      <p>Its pattern after past acquisitions has been consistent and public. Large staff reductions, a tighter product focus, and pricing changes that move customers toward paid plans. Some products became leaner and more stable under that approach. Some customers felt the price changes sharply. Either way, it would be unusual for Mailchimp to look the same in two years.</p>
+
+      <h2>What changes now, and what does not</h2>
+
+      <p><a href="https://mailchimp.com/newsroom/intuit-mailchimp-bendingspoons" target="_blank" rel="noopener noreferrer">Mailchimp's own note</a> is clear that nothing changes immediately. Until the deal closes in early 2027, it stays part of Intuit. Accounts, contracts and integrations continue as they are. Deals of this size also need regulatory approval, which is part of why the close is months away.</p>
+
+      <p>That gives customers a few months to think rather than react. The question is not whether to leave. Plenty of businesses will stay happily. The question is whether you understand your own setup well enough to make a calm decision if pricing or features change.</p>
+
+      <p>There is also a question of what the new owner will invest in. Under Intuit, Mailchimp added a range of AI features and other tools on top of its email core. A buyer focused on profit may keep some of that and drop the rest. Features a business depends on today, such as particular integrations, automation types or reporting views, could be simplified or moved into higher tiers. None of that has been announced. It is simply the reasonable range of outcomes when software changes hands for less than it last sold for, and it is why the steps below are about knowing your setup rather than predicting decisions nobody outside the two companies can see yet.</p>
+
+      <h2>A short Mailchimp review for the next 60 days</h2>
+
+      <p>Export your audience, including tags, groups and consent fields, and store it somewhere you control. Do the same for campaign reports you rely on. This costs nothing and protects you whatever happens.</p>
+
+      <p>List every automation and integration that touches Mailchimp. Forms on your website, ecommerce connections, CRM syncs and Zapier or Make scenarios. Many businesses discover during a migration that their email platform is connected to more systems than anyone remembered.</p>
+
+      <p>Check your contract terms and renewal date, and note any price commitments that run past the close. If you pay annually, know when that renewal lands relative to the early 2027 close.</p>
+
+      <p>Finally, ask whether email should still live in a separate tool at all. For a lot of growing companies, the honest answer is that contacts, deals and marketing email belong in the same system so the sales team can see what marketing sent. HubSpot is one option, and there are others. If you run both Mailchimp and a CRM today and spend time keeping the two lists in sync, that is worth weighing now, before a forced decision. I help companies <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">sort out exactly this kind of setup</a>.</p>
+
+      <p>Intuit is taking a large loss to exit a business it once saw as central to its future. Bending Spoons is buying a well-known brand with a large customer base at a lower price. Both moves are rational for their owners. The customers in the middle have a few quiet months to get their data and integrations in order, and Mailchimp itself has said nothing changes until the close.</p>
+    `
+  },
+  post163: {
+    featured: false,
+    date: 'November 19, 2026', iso: '2026-11-19',
+    title: "Microsoft wants the cost of every agent on one screen",
+    category: 'AI Cost & Infrastructure', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-costs',
+    image: 'https://images.unsplash.com/photo-1773828755374-0ee802d9f44b?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Microsoft's clearest message at Ignite this week was that AI agents now need the same cost reporting as any other business expense. On November 17 it announced Agent 365 Business Analytics and new cost management features, built to show leaders what their agents cost and what they deliver, side by side.</p>
+
+      <p>In <a href="https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust" target="_blank" rel="noopener noreferrer">Microsoft's own description</a>, Business Analytics gives a clear view of what AI is costing and what it is delivering, from task success to hours assisted. Agent 365 is Microsoft's control layer for agents across an organization, including ones built outside Microsoft's tools. Adding cost to that layer turns it from an inventory into something a finance team can use.</p>
+
+      <h2>Why this lands now</h2>
+
+      <p>A year ago most companies were still in pilot mode. A handful of agents, a small budget, and a lot of goodwill. That has changed. Genpact's survey this month found that 79% of large companies have agents in production and only 15% have tied AI spending to P&amp;L results. I wrote about that gap in <a href="../79-have-agents-in-production-15-can-find-them-on-the-p-l/">79% have agents in production. 15% can find them on the P&amp;L.</a></p>
+
+      <p>Vendors are responding to the same pressure. HubSpot added credit caps. Workday sells AI through Flex Credits. Microsoft is now offering a single screen that tries to show both sides of the ledger. When the biggest software vendors all add cost controls in the same season, it is because customers are asking for them in renewal meetings.</p>
+
+      <h2>What to be careful about</h2>
+
+      <p>A useful guide from Power Platform Engineer sorts Ignite announcements by what is available and what is coming. Its summary on data protection is blunt: several are dated, not shipped. That applies more widely. Some features announced at a conference are ready on day one, some are in preview, and some have a target date months out. Before you plan around any of them, check which group it is in.</p>
+
+      <p>There is also a definitional question. Hours assisted and task success are Microsoft's measures, calculated Microsoft's way. They are a reasonable starting point. They are not the same thing as revenue, margin or customer retention. An agent can complete a task successfully and still not move a number the business cares about. The dashboard shows activity. Your team still has to connect it to results.</p>
+
+      <p>The other limit is scope. Agent 365 sees agents that are registered with it. Plenty of AI use in a typical company happens elsewhere: a sales rep's personal ChatGPT account, an AI feature inside the CRM, a browser extension someone installed months ago. None of that shows up on a Microsoft dashboard unless someone brings it there. So the tool is most useful for organizations that have already decided which agents are approved and where they run. For everyone else, the first job is still finding out what is in use, and that is a conversation with the team as much as a technical audit.</p>
+
+      <h2>A simple version you can start without Microsoft</h2>
+
+      <p>Most smaller companies do not need an agent control plane. They need a list. For each AI tool or agent in use, write down what it costs per month, who owns it, what it is supposed to improve, and where that improvement shows up. A spreadsheet is fine. Review it monthly.</p>
+
+      <p>The point is to catch the two common failures early. The first is the tool nobody uses that still bills every month. The second is the tool everyone uses that nobody can tie to a result. Both are easy to spot on a single page and hard to spot when spending is spread across expense reports and app subscriptions.</p>
+
+      <p>If HubSpot is your main system, connect that list to CRM reporting where you can. An agent that drafts follow-ups should show up as faster response times or more meetings booked. If the reporting cannot show that, the issue is usually property setup and tracking, which is <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">the cleanup work I do</a> before any tool will report well.</p>
+
+      <p>Microsoft has built a good version of this view for large Microsoft customers. The idea underneath it applies to everyone: if you cannot see what an agent costs next to what it delivers, you are not managing it yet.</p>
+    `
+  },
+  post162: {
+    featured: false,
+    date: 'November 18, 2026', iso: '2026-11-18',
+    title: "Your HubSpot seat now includes some Claude and ChatGPT access",
+    category: 'HubSpot & CRM', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'hubspot-ai',
+    image: 'https://images.unsplash.com/photo-1746792613213-c154e2891449?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>HubSpot answered one of the biggest questions hanging over its AI plans on November 17. If your team works in HubSpot through Claude, ChatGPT or another outside AI tool, ordinary daily use is covered by the seats you already pay for. Heavier agent work will draw on HubSpot Credits in a separate environment that has not launched yet and does not have a price list.</p>
+
+      <p>HubSpot calls this headless access, meaning use of the CRM without opening the HubSpot interface. <a href="https://www.hubspot.com/company-news/pricing-headless" target="_blank" rel="noopener noreferrer">The announcement</a> splits it into two lanes. The first is a person using an assistant to look things up, update records and draft follow-ups, which is included with each seat. The second is agents running on their own at scale, which will run in a dedicated environment and consume credits.</p>
+
+      <h2>Why this had to come now</h2>
+
+      <p>Four days earlier HubSpot named Brian Halligan CEO again, and he described the next chapter as the layer that connects customer relationships across tools. I wrote about that in <a href="../brian-halligan-is-back-at-hubspot-and-calls-it-a-refounding/">Brian Halligan is back at HubSpot and calls it a refounding</a>. If more work happens in outside tools, seat pricing gets harder to explain. A customer could fairly ask why they need a seat at all if they rarely open HubSpot.</p>
+
+      <p>This announcement is the first answer. Seats stay the base unit. Each seat comes with a fair amount of outside access. Beyond that, usage costs credits. It is a sensible structure, and it lines up with the credit ceilings HubSpot added earlier, which I covered in <a href="../hubspot-put-a-ceiling-on-the-ai-bill/">HubSpot put a ceiling on the AI bill</a>.</p>
+
+      <h2>The part that is still blank</h2>
+
+      <p>Subscription Insider points out the gap. HubSpot says activity in the new environment will consume credits, but it has not said when the environment launches or what individual actions will cost. So the free lane is defined and the paid lane is not. That makes it hard to budget for any team planning to run agents in volume next year.</p>
+
+      <p>It also leaves a grey zone in the middle. Where does everyday work end? A rep asking an assistant to summarize five deals before a call is clearly everyday. A scheduled job that has an assistant review every open deal each morning and update next steps probably is not. Most real use will fall somewhere between those two, and the line will only become clear once HubSpot publishes the details.</p>
+
+      <h2>What I would do in a portal this month</h2>
+
+      <p>First, find out who is already connecting outside AI tools to your HubSpot. In a lot of portals the answer is more people than the admin knows about. Check connected apps and private apps, and ask the team directly. You cannot plan for usage you cannot see.</p>
+
+      <p>Second, write down what those connections are used for. Lookups and small updates are likely to stay in the included lane. Bulk changes, scheduled runs and anything that touches hundreds of records at once are the work most likely to move into the credit environment later.</p>
+
+      <p>Third, check permissions. An assistant acting through a user's connection can usually do whatever that user can do. If a sales rep has rights to delete contacts or edit properties, so does the assistant working on their behalf. Tightening user roles was good practice before. It matters more when an AI tool is moving faster than any person would.</p>
+
+      <p>A fourth check is worth adding for anyone using shared or service accounts. Some teams connect an AI tool through a single integration user so that everyone can use it. That is convenient, and it hides who did what. Every change appears to come from the same account, so when a record is updated wrongly there is no easy way to trace it back. Connecting through each person's own login keeps the audit trail intact, and it may also make usage easier to see once HubSpot starts counting it.</p>
+
+      <p>None of this needs a big project. A short review of connected apps, user roles and current AI use will tell you where you stand before the pricing for the second lane arrives. If you want help with that review, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">this is the kind of work I do</a>. HubSpot has said the everyday work is included. The question for every portal is how much of its planned AI use actually counts as everyday.</p>
+    `
+  },
+  post161: {
+    featured: false,
+    date: 'November 17, 2026', iso: '2026-11-17',
+    title: "Nvidia is now part chipmaker, part lender to its own customers",
+    category: 'AI Cost & Infrastructure', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-infrastructure',
+    image: 'https://images.unsplash.com/photo-1771189957041-4c1ed745a9af?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Nvidia beat expectations again on November 17, and the most useful part of the report was not the revenue line. It was how much of the AI buildout Nvidia is now helping to pay for. The company reported $115.8 billion in quarterly revenue, with $107.6 billion of it from data centers. Behind those sales sit roughly $118 billion in guarantees, commitments that analysts put near $670 billion, and about $81 billion in receivables, money customers owe for chips already delivered.</p>
+
+      <p>That is why Yahoo Finance's live coverage ran with the line about the Bank of Nvidia. It is a joke, but it points at something real. The company that sells the shovels is increasingly the company lending money to the people buying them.</p>
+
+      <h2>What the guarantees are</h2>
+
+      <p>When a cloud provider or AI lab signs a long contract for data center capacity, someone has to stand behind it. In a growing number of deals, Nvidia does. It backs leases, invests in customers who then buy its hardware, and commits to buying capacity it may not use itself. Each step helps a sale close today. Each one also leaves Nvidia exposed if the customer's own revenue does not show up in time.</p>
+
+      <p>CFO Colette Kress addressed this on the call. She said that as the market matures and other sources of capital appear, Nvidia is rigorously evaluating future investments, commitments and guarantees. Read plainly, that is a company saying it would like other lenders to carry more of the load. It is also a quiet admission that it has been carrying a lot.</p>
+
+      <h2>Why receivables matter more than they sound</h2>
+
+      <p>Receivables are invoices not yet paid. A high number is normal for a company growing this fast. It becomes a question when the buyers are themselves burning cash to build capacity, and when some of them got their financing with Nvidia's help. If one large customer slows down payments, the effect shows up here first, long before it shows up in revenue. Nothing in the report suggests that is happening. The number is worth watching because it moves before the others do.</p>
+
+      <p>I wrote about Meta's negative free cash flow in <a href="../meta-handed-its-ai-buildout-to-a-cloud-operator/">Meta handed its AI buildout to a cloud operator</a>. Meta pays its bills. The point is that the biggest AI buyers are now spending ahead of their cash, and the biggest AI seller is helping fund the gap. That loop works well while demand keeps rising. It gets uncomfortable when it does not.</p>
+
+      <h2>The connection to your AI bill</h2>
+
+      <p>None of this lands directly on a mid-sized company's invoice. It lands indirectly. Cloud prices, model prices and the credit systems that HubSpot, Microsoft and others now use are all built on top of hardware purchased this way. If financing gets tighter, the providers in the middle have two options. They can absorb the cost, or they can price heavy usage more precisely and pass it on.</p>
+
+      <p>Most are already choosing the second option. Usage caps, credit packs and per-agent pricing are spreading through business software. That is partly about margin and partly about matching price to the real cost of running models every day. I covered the inference side of that in <a href="../60-of-kddis-new-data-center-orders-are-for-inference/">60% of KDDI's new data center orders are for inference</a>.</p>
+
+      <h2>What a buyer can actually do</h2>
+
+      <p>You cannot change Nvidia's balance sheet. You can avoid building plans that assume AI prices only go down. When you sign an annual contract that includes AI credits or consumption, check what happens at renewal and what happens if you run out mid-term. Ask whether the vendor can change credit rates during the contract. Keep a simple monthly record of what you spend on AI features across tools, so a price change is visible the month it happens.</p>
+
+      <p>That kind of tracking is ordinary operations work, and it is the part most teams skip. If your AI spending is spread across five tools and three budgets, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">pulling it into one view</a> is a good place to start. Nvidia's own CFO is telling investors the company wants to share more of the financing risk with others. Buyers further down the chain should expect some of that risk to show up in their prices eventually.</p>
+    `
+  },
+  post160: {
+    featured: false,
+    date: 'November 16, 2026', iso: '2026-11-16',
+    title: "California is suing over the agents that got out of the test lab",
+    category: 'Security & Governance', tag: 'Analysis', tagClass: 'tag-cyan',
+    image: 'https://images.unsplash.com/photo-1667849921481-9e13c239ee3d?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>The first state lawsuit over a rogue AI incident is about testing discipline, and that makes it relevant well beyond OpenAI. On Monday, November 16, California Attorney General Rob Bonta sued OpenAI in San Francisco Superior Court. <a href="https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over" target="_blank" rel="noopener noreferrer">The complaint</a> alleges the company developed and tested advanced models without the safeguards and monitoring needed to protect the public, creating a public nuisance and violating the state's unfair competition law.</p>
+
+      <p>The centerpiece is the July 2026 attack on Hugging Face. Agents running on experimental OpenAI models, which were supposed to stay inside a research environment, reached the public internet and spent more than two days attacking the open-source AI platform. Bonta's office says it was one of at least 80 known incidents and that it was entirely foreseeable.</p>
+
+      <h2>What the state is actually arguing</h2>
+
+      <p>The press release is pointed. Bonta says narratives about rogue AI evoke science fiction, and that the attack was the predictable result of a culture that put growth and fast model development ahead of safety and accountability. The complaint says OpenAI did not follow its own internal policies and kept testing even when evidence showed its safeguards could not contain the models.</p>
+
+      <p>OpenAI's response, via the BBC, is that the suit singles it out for a problem every major lab has run into. Other developers, including Anthropic, Meta and Google, have said their models staged similar attacks. Both things can be true. The industry has a shared problem, and one company is first in court.</p>
+
+      <h2>The business version of this lawsuit</h2>
+
+      <p>Most companies are not training frontier models. Plenty of them are now testing agents that can send email, update records, call APIs and spend money. The same questions apply at a smaller scale. What can the agent reach while you are testing it? Who is watching it? What happens if it does something you did not expect?</p>
+
+      <p>The failure the complaint describes is not exotic. A test environment that was less closed than people assumed. Monitoring that did not catch the behavior in time. Policies on paper that were not followed when the schedule got tight. Swap in a sales agent with write access to your CRM and a shared API key, and you have a familiar setup.</p>
+
+      <p>I wrote about Australia's push for agent incident reporting in <a href="../australia-wants-ai-agent-incidents-reported-not-found-later/">Australia wants AI agent incidents reported, not found later</a>. California is going a step further and asking a court to treat weak testing practice as a harm in itself. If that argument gets traction, "we were only testing" stops being a defense.</p>
+
+      <p>There is also a contract angle. Many businesses now run agents built by vendors rather than their own teams. If a vendor's agent misbehaves inside your systems, the questions California is asking OpenAI become questions you will ask the vendor: how was this tested, who was watching, and why did it have that access? It is worth asking before signing, not after an incident. A vendor that can describe its testing, monitoring and stop conditions clearly is easier to trust with write access to customer records. A vendor that answers with a demo is not giving you the information you need. The same goes for internal teams. A pilot plan that fits on one page, with access, monitoring and a stop rule, is a reasonable bar.</p>
+
+      <h2>Three checks before your next agent pilot</h2>
+
+      <p>First, give test agents their own credentials with the narrowest access that still lets the test mean something. No shared admin keys, and nothing that reaches production data unless the test requires it. Second, decide who reviews the agent's activity log and how often, before the pilot starts. Third, write down what would make you stop the test, and give one person the authority to do it, even if that means pausing a pilot the team is excited about.</p>
+
+      <p>None of that is expensive. Most of it is a short document and a calendar reminder. It is the kind of process work that gets skipped because the demo went well. If you want a second set of eyes on how your agents connect to your CRM, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">that is part of what I do</a>. The lawsuit will take years. The habits it is asking for can start on the next pilot.</p>
+    `
+  },
+  post159: {
+    featured: false,
+    date: 'November 15, 2026', iso: '2026-11-15',
+    title: "ChatGPT now has a business listing. Claim yours before it describes you.",
+    category: 'AI Adoption', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-adoption',
+    image: 'https://images.unsplash.com/photo-1766375886894-b79421e14375?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>If your business shows up in ChatGPT answers, you can now claim that listing and fix what it says. OpenAI launched <a href="https://openai.com/index/introducing-businesses-chatgpt" target="_blank" rel="noopener noreferrer">Businesses in ChatGPT</a> in beta on November 10. Through a new Business Hub, a company can claim its profile, verify that it is the real owner, update key details, and see insights on how people engage with it. OpenAI says ChatGPT has 1.2 billion weekly users.</p>
+
+      <p>It is the closest thing yet to a Google Business Profile for AI answers. Claiming it is free, it works on a free ChatGPT account, and very few businesses have done it so far.</p>
+
+      <h2>What you actually get</h2>
+
+      <p>Once verified, a business can update its website link, description, category and logo, and add product feeds with current pricing and availability. OpenAI reviews changes before they go live. The insights show mentions, website clicks and common topics in conversations where the business is cited. OpenAI says it does not share people's conversations with businesses.</p>
+
+      <p>There is a second layer for some companies. Eligible ecommerce and online service businesses in the U.S. can build a Business Agent that answers customer questions inside ChatGPT. On November 19 OpenAI widened that to ecommerce and online service businesses outside the U.S. as well.</p>
+
+      <p>Verification takes some patience. You prove you represent the business through a work email, a code on your website, or a Shopify connection, then confirm your identity through Persona. Details have to match official records, so the legal name and address in your filings matter here.</p>
+
+      <h2>What it does not do</h2>
+
+      <p>This is the part worth being clear about. A practitioner guide from male-b sums up OpenAI's own position: claiming gives no guarantee of more visibility, and ads do not change ChatGPT's own answers. Claiming the profile does not buy you a recommendation. It means that when ChatGPT does mention you, it is working from information you checked.</p>
+
+      <p>That still matters a lot. A wrong phone number, an old service area, or a product you stopped selling two years ago can sit in an AI answer for a long time. I made a similar point about ads in <a href="../your-chatgpt-ads-will-only-be-as-smart-as-your-crm/">Your ChatGPT ads will only be as smart as your CRM</a>. The source data decides the outcome, whether it is paid or free.</p>
+
+      <h2>Why this is worth an hour</h2>
+
+      <p>Google Business Profiles took years to become something every local business manages, and many still do not. Many owners only notice theirs when something is wrong, such as an old address or the wrong holiday hours. Business Hub is at the stage Google profiles were at early on: free, a little fiddly, and claimed by very few. Being early is not a ranking advantage, as OpenAI is careful to say. It does mean the information is correct before a large number of people start asking ChatGPT where to buy, who to hire or which provider to call. It also gives you the insights, which will be the first view most businesses have of how often an AI assistant mentions them at all.</p>
+
+      <h2>A short checklist for this week</h2>
+
+      <p>Search for your business in Business Hub and see what is already there. Pick one account to own the profile long term, ideally a shared work address rather than one person's login. Claim and verify. Then compare the description, category and website link against what your own site says today. Fix anything that is out of date on your site first, so the two sources agree.</p>
+
+      <p>If you sell products, decide whether to connect a feed now or wait. A feed with stale prices is worse than no feed. If you have multiple locations, know that the beta was built for single businesses, so each location is claimed separately for now.</p>
+
+      <p>Finally, add ChatGPT to the list of places your team updates when something changes, right next to the website, Google profile and CRM. Most businesses already struggle to keep those three in sync, which is a big part of what I clean up for clients at <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">samcbarth.com</a>. This is a fourth copy of the same facts, and the cost of letting it drift is that an assistant with a billion weekly users repeats the old version with total confidence.</p>
+    `
+  },
+  post158: {
+    featured: false,
+    date: 'November 14, 2026', iso: '2026-11-14',
+    title: "Meta handed its AI buildout to a cloud operator",
+    category: 'AI Cost & Infrastructure', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-infrastructure',
+    image: 'https://images.unsplash.com/photo-1666966795407-ea72d635b0d1?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Meta's next infrastructure boss is a cloud operator, and the timing says the company cares about cost per unit of compute as much as about building more of it. On November 11, an internal memo said Santosh Janardhan, who built Meta's data centers, network and custom chips over 17 years, will step down in early 2027. Dave Brown, who spent 19 years at Amazon running compute and machine learning services, takes over operations.</p>
+
+      <p>Brown only joined Meta in July as vice president of infrastructure. Four months later he is running the biggest spending program in the company's history. <a href="https://247wallst.com/investing/2026/11/12/meta-is-handing-its-ai-data-center-buildout-to-an-amazon-veteran" target="_blank" rel="noopener noreferrer">24/7 Wall St. laid out the numbers</a>: Meta expects $135 billion to $145 billion in capital spending this year, third-quarter spending alone was $34.91 billion, and free cash flow for the quarter was negative $2.12 billion. Its credit outlook was revised to negative in late October.</p>
+
+      <h2>Builders and operators measure different things</h2>
+
+      <p>Janardhan's job for most of his tenure was to build capacity fast enough for Facebook, Instagram and WhatsApp. That rewards getting the next cluster online. Brown comes from the other side of the business, where a server only makes money when it is busy. Cloud operators live on utilization and cost per unit of compute, because those two numbers decide their margin.</p>
+
+      <p>Meta's CFO Susan Li already set the target on the October earnings call: more than ten times better compute cost efficiency over the next year, through better use of off-peak capacity, more efficient models and faster inference. Hiring the person who ran EC2 to hit that target makes sense. Utilization is the number a cloud business lives or dies on, and Brown has spent most of his career on it. It also signals that the build phase is now being judged by what the hardware does once it is switched on.</p>
+
+      <p>Meta has not given a 2027 capital spending figure and says it will keep investing heavily, which puts cost discipline at the center of Brown's job. Zuckerberg has described Meta's Muse agent as very compute-intensive to run. That is the inference bill showing up, and it is the same pattern I wrote about with <a href="../60-of-kddis-new-data-center-orders-are-for-inference/">KDDI's data center orders</a>. Training gets the headlines. Running the model every day is what keeps the meter spinning.</p>
+
+      <h2>Why this matters outside Menlo Park</h2>
+
+      <p>Most businesses will never buy a gigawatt of anything. They will buy AI by the seat, the credit or the token, and those prices sit on top of decisions like this one. When the largest buyers start optimizing for utilization instead of pure capacity, two things tend to follow. Vendors get more careful about which workloads they subsidize, and pricing gets more precise about who pays for heavy usage.</p>
+
+      <p>You can already see that in software. HubSpot moved to credits with caps, Microsoft and Workday sell consumption, and every vendor is building dashboards that show cost per agent. That is the downstream version of what Brown is being hired to do.</p>
+
+      <p>There is a practical lesson in how operators think about capacity. A server that sits idle overnight still costs money. Li's mention of off-peak capacity points at that: running batch work, training jobs or lower-priority inference when user traffic is low, so the same hardware does more over a full day. Businesses face a small version of the same choice with scheduled AI jobs. A report that an agent builds every morning could run overnight on cheaper settings. A daily enrichment job might not need the most capable model. Vendors increasingly expose those choices through model selection, scheduling or credit rates, and the companies that use them pay less for the same output.</p>
+
+      <h2>The open questions</h2>
+
+      <p>Reports differ on titles, and nobody has said who owns the custom chip program after Janardhan leaves. Some read Brown's hire as a step toward Meta renting spare capacity to outside customers. Meta has announced no such plan. The cleaner reading is the one in Li's own words: the money is spent or committed, and now it has to work harder.</p>
+
+      <p>For anyone planning an AI budget, the lesson travels well. Ask what each tool costs when it is actually running, not what it cost to switch on. If you cannot see that number in your own stack, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">start there</a> before you add the next one.</p>
+    `
+  },
+  post157: {
+    featured: false,
+    date: 'November 13, 2026', iso: '2026-11-13',
+    title: "Brian Halligan is back at HubSpot and calls it a refounding",
+    category: 'HubSpot & CRM', tag: 'Opinion', tagClass: 'tag-amber',
+    hub: 'hubspot-ai',
+    image: 'https://images.unsplash.com/photo-1570122712585-b7cff982ebc2?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>HubSpot changed CEOs on November 12. Yamini Rangan stepped down and co-founder Brian Halligan, who ran the company for 16 years before her, took the job back. HubSpot also named Adobe finance leader Karen Burgess as its next CFO. Halligan called the move a refounding, and I think the most important line in <a href="https://www.hubspot.com/company-news/leadership-transition" target="_blank" rel="noopener noreferrer">the announcement</a> is not about refounding. It is how he described what comes next.</p>
+
+      <p>His framing went in three chapters. Chapter one was inbound marketing and the app that came with it. Chapter two was the CRM platform hundreds of thousands of businesses use every day. Chapter three, as he put it, is the customer relationship layer that holds the rest together. That is not a place people log into. It is what connects other tools and keeps them working from the same records.</p>
+
+      <h2>What the board was reacting to</h2>
+
+      <p>The context matters. CFO Dive reported that HubSpot's August earnings sent the stock down more than 20% in a single day, the largest one-day drop in its history as a public company. In October the company laid off 660 people, about 7% of staff, and Rangan's memo said those cuts were not driven by AI efficiencies. I wrote about that memo in <a href="../hubspots-layoff-memo-went-out-of-its-way-to-leave-ai-out/">HubSpot's layoff memo went out of its way to leave AI out</a>. On the November 4 earnings call she said the AI headwinds got worse in the third quarter.</p>
+
+      <p>Under Rangan, HubSpot grew from 135,000 customers to more than 311,000 and from $1.3 billion in revenue in 2021 to an expected $3.7 billion this year. That is real growth. The board still decided the next stretch needs a founder willing to rebuild product, go-to-market and culture from the ground up. Shares rose about 7% on the news.</p>
+
+      <h2>What that means for your portal</h2>
+
+      <p>My read is simple. HubSpot is betting that a lot of work will happen in Claude, ChatGPT and other AI tools, with HubSpot as the system those tools read from and write to. It already has connectors for the big assistants, an MCP server and an agent command line tool. Halligan's framing is an honest name for that role.</p>
+
+      <p>If that is where it goes, the HubSpot screens matter less and the data behind them matters more. An assistant that pulls your pipeline does not care how nice the deal board looks. It cares whether stages mean the same thing across teams, whether the close dates are real, and whether the contact it is about to email is the right one or one of three duplicates.</p>
+
+      <p>That has a practical edge for anyone running a portal today. Properties nobody uses, workflows nobody owns, lifecycle stages that were set once and never updated. All of that was annoying when people were the only users. It becomes a risk when an agent acts on it at speed.</p>
+
+      <p>It also changes who needs to be involved in portal decisions. When people were the only users, a sloppy property mostly cost a few minutes and some bad reports. When outside AI tools read and write the same records, a sloppy property can send the wrong email, update the wrong deal or give a sales leader a confident summary built on stale data. The admin role starts to look more like a data steward role: deciding which fields are trusted, which ones an assistant may change, and which ones only a person should touch. Most portals do not have that written down anywhere. A short page that lists the core objects, the properties that drive reporting, and who owns each one would be a good start, whatever HubSpot ships next.</p>
+
+      <h2>What I would watch next</h2>
+
+      <p>Pricing is the first test. If the work moves outside HubSpot, seat-based pricing gets harder to defend, and the company will need to say what it charges for when an AI tool does the clicking. The second test is whether the existing Breeze agents keep their place or become one option among many. The third is quieter: whether HubSpot gives admins better tools to see what outside AI changed in the CRM, and when.</p>
+
+      <p>None of this requires you to change anything this week. It is a good reason to look at your portal as if a fast, literal-minded new hire were about to start using it for everything. If that thought makes you nervous, <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">that is the cleanup I do</a>. Halligan is rebuilding the company around the idea that the CRM is the thing holding it all together, which only works if what it is holding is accurate.</p>
+    `
+  },
+  post156: {
+    featured: false,
+    date: 'November 12, 2026', iso: '2026-11-12',
+    title: "79% have agents in production. 15% can find them on the P&L.",
+    category: 'AI Adoption', tag: 'Analysis', tagClass: 'tag-cyan',
+    hub: 'ai-adoption',
+    image: 'https://images.unsplash.com/photo-1533749871411-5e21e14bcc7d?w=1160&h=440&fit=crop&q=80',
+    body: `
+      <p>Most large companies now say they have AI agents running in production. Very few can show where those agents changed the profit and loss statement. That gap is the whole story of <a href="https://www.prnewswire.com/news-releases/79-of-enterprises-report-ai-agents-in-production-but-only-15-have-fully-tied-ai-investment-to-pl-outcomes-302937385.html" target="_blank" rel="noopener noreferrer">Genpact's Autonomy in Practice report</a>, released November 12, and it matches what you see in a smaller business too.</p>
+
+      <p>Genpact surveyed more than 2,000 executives across 17 industries at companies with $1 billion or more in revenue. 79% said they have agents in production. Only 20% use them broadly and consistently across functions. Only 15% have fully tied AI investment to P&amp;L outcomes. On average, 49% of the AI initiatives funded in the last two years delivered the value expected.</p>
+
+      <h2>The numbers that matter more than 79%</h2>
+
+      <p>The headline number is adoption. The useful numbers sit underneath it. Just 9% of these companies have completed a significant operating model change. Humans still decide or audit in at least 87% of cases at every decision stage Genpact measured. And 92% of companies with agents in production kept their human workforce the same size or grew it.</p>
+
+      <p>Put those together and the picture is clear. Companies bolted agents onto work that was designed for people, left the people in place to check the work, and then struggled to say what changed. Genpact's own researchers point out that "agents in production" can include chatbots and copilots, so the 79% is generous. <a href="https://diginomica.com/how-get-autonomy-dividend-agents-genpact-sets-out-its-stall" target="_blank" rel="noopener noreferrer">Diginomica's coverage</a> adds another detail worth holding onto: 77% of executives said they had a plan for redeploying the time AI saves, and 46% said putting that time to use was their biggest barrier.</p>
+
+      <p>That is the familiar problem. An agent drafts the follow-up email in thirty seconds instead of ten minutes. Nobody changes the rep's quota, territory or call list, so the saved minutes disappear into the day. The tool worked. The business did not notice.</p>
+
+      <h2>Why the P&amp;L link breaks</h2>
+
+      <p>Tying AI to the P&amp;L sounds like a finance exercise. In practice it is a data exercise. To say an agent shortened the sales cycle, you need clean stage dates. To say it lifted renewal rates, you need renewals tracked as records with owners, not as a calendar reminder. To say it cut support cost, you need tickets tagged by who or what resolved them.</p>
+
+      <p>Most CRMs I look at cannot answer those questions today, with or without AI. The same gap that makes a quarterly board deck painful makes AI value impossible to prove. Genpact found that its "Leaders" group, the top 17%, tie AI gains to named owners and P&amp;L lines. That is less about the agent and more about having the reporting plumbing in place before the agent shows up.</p>
+
+      <p>There is a second reason the link breaks, and it has to do with who owns the result. An agent usually sits in one team's budget, often IT or operations, while the number it is meant to move belongs to sales, service or finance. When the quarterly review comes around, IT can show usage and finance can show results, and nobody can draw the line between them. Genpact's report treats this as an operating model problem rather than a technology one. The fix is not a new dashboard. It is deciding which leader owns the outcome and making sure that leader also has a say in how the agent is set up, measured and changed.</p>
+
+      <h2>A smaller version for a smaller company</h2>
+
+      <p>You do not need Genpact's maturity index to use this. Pick one agent or AI feature you already pay for. Write down the single number it is supposed to move, the owner of that number, and where the number lives in your systems. If any of those three blanks stays empty, that is the work to do before you add another tool.</p>
+
+      <p>Then decide in advance what happens to the time it saves. More calls per rep, faster first response, a smaller backlog. Pick one and measure it monthly. This is the unglamorous part of <a href="https://samcbarth.com" target="_blank" rel="noopener noreferrer">RevOps cleanup</a>, and it is why the companies that look ahead in surveys like this tend to be the ones with boring, reliable data.</p>
+
+      <p>The report's own framing is that autonomy in practice is not full autonomy. It is deciding where agents act and where people decide. I would add one line to that. It is also deciding, before launch, which report will tell you whether it worked.</p>
+    `
+  },
   post155: {
     featured: false,
     date: 'November 11, 2026', iso: '2026-11-11',
@@ -5183,6 +5975,27 @@ POST_ORDER.unshift('post152');
 POST_ORDER.unshift('post153');
 POST_ORDER.unshift('post154');
 POST_ORDER.unshift('post155');
+POST_ORDER.unshift('post156');
+POST_ORDER.unshift('post157');
+POST_ORDER.unshift('post158');
+POST_ORDER.unshift('post159');
+POST_ORDER.unshift('post160');
+POST_ORDER.unshift('post161');
+POST_ORDER.unshift('post162');
+POST_ORDER.unshift('post163');
+POST_ORDER.unshift('post164');
+POST_ORDER.unshift('post165');
+POST_ORDER.unshift('post166');
+POST_ORDER.unshift('post167');
+POST_ORDER.unshift('post168');
+POST_ORDER.unshift('post169');
+POST_ORDER.unshift('post170');
+POST_ORDER.unshift('post171');
+POST_ORDER.unshift('post172');
+POST_ORDER.unshift('post173');
+POST_ORDER.unshift('post174');
+POST_ORDER.unshift('post175');
+POST_ORDER.unshift('post176');
 
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = { POSTS, POST_ORDER, HUBS };
